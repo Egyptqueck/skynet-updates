@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "0.4.6",
-  "size": 66285,
-  "sha256": "7240947e7ec27a4c79b8339e89aa1247a5c7f3390a81dc5607a6d19a59300412",
-  "notes": "زرار رد ورفض على إشعار المكالمة. الرنة بتشتغل والتطبيق مفتوح. مكالمة صوت مباشرة من اسم الشخص، وقايمة جنب كل اسم.",
+  "versionCode": 14,
+  "versionName": "0.4.7",
+  "size": 70381,
+  "sha256": "525b5b8c18c9988bedaa96504c7f977125a459d8e7fd1650a9eab5e6baf0431e",
+  "notes": "طرق اتصال: واي فاي، هوت سبوت، وواي فاي دايركت، واختيار تلقائي للأسرع. من تبويب الشبكة.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/meet-latest.apk"
 }
