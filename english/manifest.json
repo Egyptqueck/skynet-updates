@@ -1,1 +1,8 @@
-{"versionCode": 2, "versionName": "0.2.0", "size": 50150, "sha256": "1d59498fd3672a4526746506333a3e4f234b11f820f5cd7da508f39e7ca2ac04", "notes": "فحص تلقائي لنفسه بيتبعت أرقامه لإنستنكت، وتصحيح الكلام في الشاشة", "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/english/english-latest.apk"}
+{
+  "versionCode": 3,
+  "versionName": "0.3.0",
+  "size": 3573083,
+  "sha256": "7c5173656267b1701d7c72b720dcf812ecc4aaf78ff21abbf7d2911332a32a93",
+  "notes": "صوت مسجّل جوه التطبيق للكلمات والجمل والقصص، وزرار سماع في الدروس. من غير نت ومن غير جوجل.",
+  "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/english/english-latest.apk"
+}
