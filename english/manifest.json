@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3.0",
+  "versionCode": 4,
+  "versionName": "0.3.1",
   "size": 3573083,
-  "sha256": "7c5173656267b1701d7c72b720dcf812ecc4aaf78ff21abbf7d2911332a32a93",
-  "notes": "صوت مسجّل جوه التطبيق للكلمات والجمل والقصص، وزرار سماع في الدروس. من غير نت ومن غير جوجل.",
+  "sha256": "613d46959471179b8e8ffa4744396457f3a0d34b6c94e5a47f727880f0289d74",
+  "notes": "إصلاح الصوت: التسجيلات المسجلة بقت تشتغل في الدروس والقصص.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/english/english-latest.apk"
 }
