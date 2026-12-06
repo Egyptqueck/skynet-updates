@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "0.22.0",
-  "size": 3318902,
-  "sha256": "63a2d71ac6fdb097453991255bad2f6105a9a1b5876b3f2b7b7a56197644387c",
-  "notes": "أول رد من العقل المحلي أسرع (بيحفظ مقدمة السؤال الثابتة). زراير الضغط والفحص مستخبية لحد ما النموذج ينزل.",
+  "versionCode": 27,
+  "versionName": "0.23.0",
+  "size": 3322998,
+  "sha256": "609738d9579831e3fd71c14e69be7db5ae5978c592b1a02a35bcf4ba57089282",
+  "notes": "البحث في المكتبة بقى بالكلمة على النص كله: بيلاقي الكلمة وبداياتها (زي دودي/دودية)، وبيقول ظهرت كام مرة وفين، والكلمة متعلّمة في المقتطف.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-latest.apk"
 }
