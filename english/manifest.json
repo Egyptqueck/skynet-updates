@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "0.3.3",
+  "versionCode": 7,
+  "versionName": "0.3.4",
   "size": 6529116,
-  "sha256": "37665c7fe785aa687cf1e0e443386dc0ea14ca8e5c81acf2ec4028f9c6a64e93",
-  "notes": "إصلاح نطق كلمتين في الترجمة العربية (him و will).",
+  "sha256": "52025e00ebcf45d5cc40accd8db88bff0e4f0d1ff7ef375fc8405b5f60825316",
+  "notes": "إصلاح تشغيل سلاسل الصوت",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/english/english-latest.apk"
 }
