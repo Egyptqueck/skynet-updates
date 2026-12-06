@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "0.3.2",
-  "size": 6500444,
-  "sha256": "b4563aed2172db45c51b9470f5f5ecb9ac96d78a9425109164027ecee55f331c",
-  "notes": "نطق الترجمة العربية: دوس على الكلمة تسمع الإنجليزي وبعده العربي.",
+  "versionCode": 6,
+  "versionName": "0.3.3",
+  "size": 6529116,
+  "sha256": "37665c7fe785aa687cf1e0e443386dc0ea14ca8e5c81acf2ec4028f9c6a64e93",
+  "notes": "إصلاح نطق كلمتين في الترجمة العربية (him و will).",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/english/english-latest.apk"
 }
