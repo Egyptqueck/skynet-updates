@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "0.24.0",
+  "versionCode": 29,
+  "versionName": "0.25.0",
   "size": 3392771,
-  "sha256": "e52122b1e2bd1aa2a5fed1b34d93bf8fad8a8ed26d2cecb8d5fc37cdf4b34dbb",
-  "notes": "واجهة جديدة: خط القاهرة، ألوان ليلية، فقاعات محادثة، وأزرار أكبر. نفس الوظائف بدون ميزات جديدة.",
+  "sha256": "c1a7e5209bd6d1e0ded505b9d4810cda7a9d29e331f92dba3f69150d8d021ccc",
+  "notes": "نسبة تحميل حقيقية وشريط لكل ثيم (فيستا/ماتريكس/ترميناتور). شاشة التثبيت الأخيرة بتاعة أندرويد.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-latest.apk"
 }
