@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "0.25.0",
-  "size": 3392771,
-  "sha256": "c1a7e5209bd6d1e0ded505b9d4810cda7a9d29e331f92dba3f69150d8d021ccc",
-  "notes": "نسبة تحميل حقيقية وشريط لكل ثيم (فيستا/ماتريكس/ترميناتور). شاشة التثبيت الأخيرة بتاعة أندرويد.",
+  "versionCode": 30,
+  "versionName": "0.26.0",
+  "size": 3396867,
+  "sha256": "a6ebd14410732e75ec8477d91ba2758b244c0e489e4225538d202451da6d5b7e",
+  "notes": "شريط ونسبة في فحص السرعة كمان، بشكل كل ثيم: نسبة الخطوات الحقيقية وسرعة القراءة من بايتات فعلية.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-latest.apk"
 }
