@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "0.7.4",
+  "versionCode": 25,
+  "versionName": "0.7.5",
   "size": 219092,
-  "sha256": "d23cfa7aec36aa6a9feb002a610f0f61a24f84516872d7c48d169659bad53f07",
-  "notes": "إصلاح تاب التشخيص: الزرار مكانش متوصل بأي حاجة فالضغط عليه مكنش بيفتح الشاشة. دلوقتي بيفتح ويعرض البنود كلها.",
+  "sha256": "a820d9a156534f31788b7e54b25a37e517924a9d12e756431db0b46165125836",
+  "notes": "نسخة من التحديث بتتحفظ في Download/Lamma قابلة للمشاركة والبلوتوث، فيديو بشاشة كاملة مع إخفاء الأزرار بالضغط وزر خروج، وزرار التشخيص كمان من تاب التحديث.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/meet-latest.apk"
 }
