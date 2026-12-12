@@ -1,0 +1,8 @@
+{
+  "versionCode": 19,
+  "versionName": "0.6.0",
+  "size": 210900,
+  "sha256": "69b2575c7bba7678c3d6c4ecaed85b8e43743736744a51d61b1c110411436ef9",
+  "notes": "فيديو داخل المكالمة الصوتية: زرار كاميرا 480p، فيديو الطرف التاني في نفس الشاشة، تبديل كاميرا، ورجوع تلقائي للصوت لو الإشارة ضعفت. تأخير صوت أقل. شاشة المكالمة اتظبطت، وكارت البلوتوث اتصغّر.",
+  "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/meet-latest.apk"
+}
