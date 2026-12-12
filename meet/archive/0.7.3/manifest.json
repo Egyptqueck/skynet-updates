@@ -1,0 +1,8 @@
+{
+  "versionCode": 23,
+  "versionName": "0.7.3",
+  "size": 219092,
+  "sha256": "0a28c73e70f61ee418379604e06cf17c2778610529bdba80343109f2b9ed68e7",
+  "notes": "إصلاحات فيديو (استقبال صورة الطرف التاني، تبديل كاميرا بزر، عرض الفيديو كامل بنسبة أبعاده)، وتاب «التشخيص» بفحص ذاتي وسبب كل فشل وإصلاحه وإرسال التقرير.",
+  "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/meet-latest.apk"
+}
