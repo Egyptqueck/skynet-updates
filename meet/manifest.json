@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "0.7.7",
+  "versionCode": 28,
+  "versionName": "0.7.8",
   "size": 227284,
-  "sha256": "a184dffe16877278a30e9199b526f99471e40a4e37718d24755b428772dfbc7b",
-  "notes": "التشخيص بقى يصور كل الشاشات ويبعتها لوحده على قناة التقارير (صور مصغّرة)، مع نسخة محلية في Download/lamma-diag وعدّاد اتصورت/اتبعتت وسبب أي فشل. وتقرير التشخيص بقى يوضح النتيجة الحقيقية للإرسال.",
+  "sha256": "caefabf86a0550d4e2a5ff8cb7f462f6e414de36f26965e74f7df681797895b3",
+  "notes": "مع كل صورة شاشة بيتبعت ملف تخطيط JSON: مقاس الشاشة وdpr، مكان وحجم كل عنصر ظاهر، والعناصر المخفية واللي بره الشاشة، وارتفاع الصفحة — عشان أي فرق بين موبايلين يبان من البيانات.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/meet-latest.apk"
 }
