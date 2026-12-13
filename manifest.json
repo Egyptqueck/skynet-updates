@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "0.28.0",
+  "versionCode": 33,
+  "versionName": "0.29.0",
   "size": 3405122,
-  "sha256": "b1cf9614a4bf74c26222049776029779be21f63289c2cf596c5b842dd1e61d7c",
-  "notes": "التطوير الذاتي: التطبيق بيسجل مشاكله ويظبط اللي يقدر عليه لوحده، والباقي بيتبعت لإنستنكت.",
+  "sha256": "d77b64695a1a8662cd6c22584124a08521e2354a61bee968551b69933cb87e7b",
+  "notes": "التطوير الذاتي بقى بيمر على مُقيّم: ينفّذ الصح، يرمي الغلط، ويستنى اللي محتاج كود.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-latest.apk"
 }
