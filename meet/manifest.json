@@ -1,8 +1,8 @@
 {
-  "versionCode": 50,
-  "versionName": "0.8.21",
+  "versionCode": 51,
+  "versionName": "0.8.22",
   "size": 255956,
-  "sha256": "9fe6d27c882899f7a8ae4f52deacd6bb2abb9ebbb1487aa2693013988e2c36c3",
-  "notes": "0.8.21: رجوع لسلوك الفيديو الآمن — الكاميرا بتتطلب 640×480 من غير أي aspectRatio، والفيديو المحلي والبعيد بـcontain (الصورة كاملة من غير قص) في الوضع العادي والملء، والتشخيص بيسجل المقاس الحقيقي ونسبة الإطار والوضع.",
+  "sha256": "654508f946f8f44b0cd146020aaddf46df8872f1078b2e7666054bff441a3d54",
+  "notes": "0.8.22: جودة فيديو حقيقية — maxBitrate عبر setParameters (٨٠٠ كيلو واي فاي / ٤٠٠-٥٠٠ إنترنت)، contentHint=motion، ترتيب الكوديك VP8 ثم H264، واختيار جودة (منخفضة/متوسطة/عالية) أثناء المكالمة، وعرض المقاس والبت ريت الفعلي من getStats. زائد 0.8.21: رجوع الفيديو لـcontain و640×480.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/meet-latest.apk"
 }
