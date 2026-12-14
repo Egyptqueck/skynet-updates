@@ -1,9 +1,9 @@
 {
-  "versionCode": 56,
-  "versionName": "0.8.27",
+  "versionCode": 57,
+  "versionName": "0.8.28",
   "size": 264148,
-  "sha256": "9fdd6749185539b45290b9643acbf9a0d45a6fee9d0f2bdd2ed60e1c5586e2fd",
-  "notes": "0.8.27: إغلاق المكالمة من أي طرف بقى يوصل للطرف التاني كإشارة (bye / call-end)، والمكالمة والشات بيتقفلوا لوحدهم عنده، و«مشغول» بيترفع فورًا. زائد نبض كل 5 ثواني ومهلة 30 ثانية لو الطرف اختفى، وإغلاق تلقائي لو الاتصال قطع. زائد كل اللي في 0.8.26 (تحميل بيكمّل من مكانه) و0.8.25 (إصلاح التثبيت وفحص تحديث مش متكاش) و0.8.23 (جودة فيديو تلقائية + مسافات الشاشة).",
+  "sha256": "3abf713fa107664a22dcda230cb49093d4498a4d533a00b1b9d45663b9efb057",
+  "notes": "0.8.28: أسماء التابات بقت قصيرة وبسطر واحد (تشخيص/دردشة) والخط بيصغر لوحده بدل ما يتقطع، والشريط بياخد مسافة شريط التنقل السفلي من النظام. زائد كل اللي في 0.8.27 (إغلاق المكالمة من أي طرف + نبض ومهلة 30 ثانية) و0.8.26 (تحميل بيكمّل من مكانه) و0.8.25 (إصلاح التثبيت وفحص تحديث مش متكاش) و0.8.23 (جودة فيديو تلقائية + مسافات الشاشة).",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/meet-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/archive/0.8.27/meet-0.8.27.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/archive/0.8.28/meet-0.8.28.apk"
 }
