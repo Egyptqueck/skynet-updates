@@ -2,7 +2,7 @@
   "versionCode": 51,
   "versionName": "0.8.22",
   "size": 255956,
-  "sha256": "654508f946f8f44b0cd146020aaddf46df8872f1078b2e7666054bff441a3d54",
-  "notes": "0.8.22: جودة فيديو حقيقية — maxBitrate عبر setParameters (٨٠٠ كيلو واي فاي / ٤٠٠-٥٠٠ إنترنت)، contentHint=motion، ترتيب الكوديك VP8 ثم H264، واختيار جودة (منخفضة/متوسطة/عالية) أثناء المكالمة، وعرض المقاس والبت ريت الفعلي من getStats. زائد 0.8.21: رجوع الفيديو لـcontain و640×480.",
+  "sha256": "52e8e6f99b275322e1339ab6aa1a77f7dbeda51be43ce5188eb798c0a0b34be8",
+  "notes": "0.8.22: جودة فيديو حقيقية (maxBitrate عبر setParameters، contentHint=motion، ترتيب VP8 ثم H264، اختيار جودة منخفضة/متوسطة/عالية أثناء المكالمة، وعرض المقاس والبت ريت من getStats) — والتعارف في تاب «بعيد» بقى غير متزامن بالكامل فمفيش تهنيج عند فتح التاب أو الضغط على «خلّي جهازي ظاهر». زائد 0.8.21: الفيديو contain و640×480.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/meet-latest.apk"
 }
