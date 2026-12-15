@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "0.1.9",
+  "versionCode": 11,
+  "versionName": "0.1.10",
   "size": 169238,
-  "sha256": "5703ec85d3c4603b1db366cfd0e9adbaf3b6db56901c1ab1537badb024d5ceea",
-  "notes": "0.1.9: حاسبة المياه بجدولين (٢٠٢٦ القابضة / قديمة EWRA) بتفصيل سطر سطر، مع العداد بالجنيه والتشخيص والمزامنة.",
+  "sha256": "f57224979ae536df0edfd64ba84eab942de2574857e5879a413e99d201206755",
+  "notes": "0.1.10: المياه بجدول EWRA افتراضي، وبنية جدول كهربا جاهزة للشرائح الرسمية مع سعر الوحدة اليدوي كتجاوز.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.9/flousy-0.1.9.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.10/flousy-0.1.10.apk"
 }
