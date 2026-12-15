@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "0.1.10",
+  "versionCode": 12,
+  "versionName": "0.1.11",
   "size": 169238,
-  "sha256": "f57224979ae536df0edfd64ba84eab942de2574857e5879a413e99d201206755",
-  "notes": "0.1.10: المياه بجدول EWRA افتراضي، وبنية جدول كهربا جاهزة للشرائح الرسمية مع سعر الوحدة اليدوي كتجاوز.",
+  "sha256": "2ac3ec4f66827dda59c173714d4b1535d1412e460541d34664394c83289b1b6e",
+  "notes": "0.1.11: تعريفة الكهربا الرسمية (إبريل ٢٠٢٦) بشرائح وخدمة عملاء، ورسوم ودمغات لكل فاتورة وأقساط اختيارية، وتفصيل سطر سطر.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.10/flousy-0.1.10.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.11/flousy-0.1.11.apk"
 }
