@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "0.1.11",
-  "size": 169238,
-  "sha256": "2ac3ec4f66827dda59c173714d4b1535d1412e460541d34664394c83289b1b6e",
-  "notes": "0.1.11: تعريفة الكهربا الرسمية (إبريل ٢٠٢٦) بشرائح وخدمة عملاء، ورسوم ودمغات لكل فاتورة وأقساط اختيارية، وتفصيل سطر سطر.",
+  "versionCode": 13,
+  "versionName": "0.1.12",
+  "size": 173334,
+  "sha256": "1ac89e4d367b83346042cf631992a7ee3165826aede8fb2e05e2824f30d65a41",
+  "notes": "0.1.12: الالتزامات اللي فات ميعادها بقت تظهر في نظرة عامة وفي أقرب التزام جاي وفي التوقعات، بالأيام والمبلغ.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.11/flousy-0.1.11.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.12/flousy-0.1.12.apk"
 }
