@@ -1,9 +1,9 @@
 {
-  "versionCode": 4,
-  "versionName": "0.1.3",
-  "size": 148758,
-  "sha256": "b36bd7134bc06c633aca38b2838ee2336e3c043b19a3c1a6b2e0bad681f59a36",
-  "notes": "0.1.3: تاب «كهربا ومياه» بدل «العدادات»، ونسخة احتياطية في ملف مقفولة بباسورد (AES-GCM + PBKDF2)، واسترجاع من ملف.",
+  "versionCode": 7,
+  "versionName": "0.1.6",
+  "size": 161046,
+  "sha256": "71a621af5403f0bbc6dbe00e9d504504a3436d070139d2cac4e1713658b8013a",
+  "notes": "0.1.6: إصلاح المزامنة على الراوتر — تصريح الاتصال العادي (usesCleartextTraffic)، بورت ثابت 47823، سطر «جاهز للاستقبال» على المستقبِل، ورسائل فشل بتقول السبب بالظبط.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.3/flousy-0.1.3.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.6/flousy-0.1.6.apk"
 }
