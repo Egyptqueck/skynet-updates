@@ -1,9 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "0.1.7",
-  "size": 165142,
-  "sha256": "330f017b3b424dac9159a445a8da4ee51cd3a9584d535b8421e5923f81191717",
-  "notes": "0.1.7: إصلاح الاتصال في المزامنة على الراوتر، وكارت تشخيص في الإعدادات بيبعت تقرير تقني نصي. ومعاها النسخة الاحتياطية المقفولة بباسورد واسم تاب «كهربا ومياه».",
+  "versionCode": 9,
+  "versionName": "0.1.8",
+  "size": 169238,
+  "sha256": "790a2b9d56daa129659ca2a2952e29bcabfe4c785a2a818cb29e2a2db16848be",
+  "notes": "0.1.8: العداد بقى بيطلع فلوس — سعر وحدة لكل عداد، الفاتورة بالجنيه، وحالة متدفعتش/اتدفعت، وربط مع المصروف القديم من غير أي حذف. ومعاها أداة التشخيص والمزامنة.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.7/flousy-0.1.7.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.8/flousy-0.1.8.apk"
 }
