@@ -1,9 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "0.1.8",
+  "versionCode": 10,
+  "versionName": "0.1.9",
   "size": 169238,
-  "sha256": "790a2b9d56daa129659ca2a2952e29bcabfe4c785a2a818cb29e2a2db16848be",
-  "notes": "0.1.8: العداد بقى بيطلع فلوس — سعر وحدة لكل عداد، الفاتورة بالجنيه، وحالة متدفعتش/اتدفعت، وربط مع المصروف القديم من غير أي حذف. ومعاها أداة التشخيص والمزامنة.",
+  "sha256": "5703ec85d3c4603b1db366cfd0e9adbaf3b6db56901c1ab1537badb024d5ceea",
+  "notes": "0.1.9: حاسبة المياه بجدولين (٢٠٢٦ القابضة / قديمة EWRA) بتفصيل سطر سطر، مع العداد بالجنيه والتشخيص والمزامنة.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.8/flousy-0.1.8.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.9/flousy-0.1.9.apk"
 }
