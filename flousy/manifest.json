@@ -1,9 +1,9 @@
 {
-  "versionCode": 13,
-  "versionName": "0.1.12",
+  "versionCode": 14,
+  "versionName": "0.1.13",
   "size": 173334,
-  "sha256": "1ac89e4d367b83346042cf631992a7ee3165826aede8fb2e05e2824f30d65a41",
-  "notes": "0.1.12: الالتزامات اللي فات ميعادها بقت تظهر في نظرة عامة وفي أقرب التزام جاي وفي التوقعات، بالأيام والمبلغ.",
+  "sha256": "9b0b05bfdb9b14c8b1d86b72d15b81798826bf3a9d6cae438aa8fb7e95283c9c",
+  "notes": "0.1.13: كل دفعة متكررة بقت لوحدها: اتدفعت / متأخرة / جاية، بالجنيه وبعدد الدفعات، ومن غير تحميل مزدوج.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.12/flousy-0.1.12.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.13/flousy-0.1.13.apk"
 }
