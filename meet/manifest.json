@@ -1,9 +1,9 @@
 {
-  "versionCode": 61,
-  "versionName": "0.8.32",
+  "versionCode": 62,
+  "versionName": "0.8.33",
   "size": 268244,
-  "sha256": "fc871f4ef91d42c26efeff63eaa73f0662a30a412903f250f5fdea1f2e04dec4",
-  "notes": "0.8.32: إصلاح اختفاء أيقونة التطبيق وجملة «شات ومكالمات من غير نت» تحت شريط الحالة — التطبيق بقى يبلّغ النظام إنه يستخدم منطقة النوتش، فحدود الشريط اللي بتوصل للواجهة بقت الارتفاع الحقيقي كامل والهيدر بقى ينزل تحته صح. وشريط التابات بقى أقرب لأزرار النظام بمسافة صغيرة طبيعية. زائد كل اللي في 0.8.31 (عمود flex واحد) و0.8.30 و0.8.29.",
+  "sha256": "0058e84ba39c589b25f8c32fa9f8077a98953b4e1baafc2f2907f4a79571e435",
+  "notes": "0.8.33: أيقونة التطبيق وجملة «شات ومكالمات من غير نت» رجعوا ظاهرين كاملين تحت شريط الحالة (التطبيق بقى يستخدم منطقة النوتش فالحد اللي بيوصله هو ارتفاع الشريط الحقيقي كامل)، وشريط التابات رجع لمسافة النظام كاملة فالليبلز كاملة ومقروءة وفوق أزرار النظام بمسافة 4 بكسل. زائد كل اللي في 0.8.32 و0.8.31 و0.8.30.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/meet-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/archive/0.8.32/meet-0.8.32.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/archive/0.8.33/meet-0.8.33.apk"
 }
