@@ -1,0 +1,9 @@
+{
+  "versionCode": 35,
+  "versionName": "0.31.0",
+  "size": 3421578,
+  "sha256": "4e3c26f4b09beb65c1732766cddb1dac024c71ba58671e22b9e18f98a600d48c",
+  "notes": "نسخة جديدة بمفتاح توقيع جديد، فمحتاجة تثبيت مرة واحدة بعد إزالة القديمة. فيها: نقل النسخة لتليفون تاني على نفس الشبكة من غير نت، وزرار «ابعت التقرير»، واستيراد الملاحظات زي ما هو.",
+  "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-latest.apk",
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/archive/0.31.0/skynet-latest.apk"
+}
