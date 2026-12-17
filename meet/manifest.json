@@ -1,9 +1,9 @@
 {
-  "versionCode": 66,
-  "versionName": "0.8.37",
+  "versionCode": 67,
+  "versionName": "0.8.38",
   "size": 264148,
-  "sha256": "036e27d40aa76f920f2cfd6432992480dc8f083379e56c9c687718d7c74287a0",
-  "notes": "0.8.37: (1) اتشال بار العنوان بتاع النظام اللي كان بيطلع شريط أسود مكتوب فيه «لمّة» فوق الهيدر (ActionBar من ثيم أندرويد الافتراضي)، وخلفية النافذة بقت نفس لون الهيدر فمفيش أي أسود فوق — الهيدر بيبدأ من تحت شريط الحالة بلون واحد متصل. (2) اتشال تأكيد الجهاز بالأرقام بالكامل: الشاشة والزرارين والمقارنة وكود SAS وكل النصوص اللي بتذكرها — الاتصال بيكمل على طول. زائد كل اللي في 0.8.36 و0.8.35.",
+  "sha256": "a591d83e311b67dec96608fd68164cf6601b8b34d231f7a0e9ee13dbb59431e3",
+  "notes": "0.8.38: اتشال بار العنوان الأصلي (ActionBar) نهائيًا: ثيم الشاشة بقى Theme.Material.Light.NoActionBar وطلبنا No Title قبل تحميل الواجهة وقفلنا أي ActionBar، فالشريط الأسود اللي كان مكتوب فيه «لمّة» فوق الهيدر مش موجود، والحد العلوي رجع 40dp (68px) بدل 96dp (163px)، وخلفية النافذة بقت نفس لون الهيدر #f5fafd. زائد شيل تأكيد الأرقام بالكامل (شاشة وزرارين وكود SAS ونصوص) اللي في 0.8.37، وتصليح سجل الأخطاء اللي في 0.8.36.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/meet-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/archive/0.8.37/meet-0.8.37.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/archive/0.8.38/meet-0.8.38.apk"
 }
