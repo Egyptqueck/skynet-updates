@@ -1,9 +1,9 @@
 {
-  "versionCode": 60,
-  "versionName": "0.8.31",
+  "versionCode": 61,
+  "versionName": "0.8.32",
   "size": 268244,
-  "sha256": "3f031a3812b1e6e2ee319d20e3e2d0da2c32e58ae29c2da7bf5052dd978bbd33",
-  "notes": "0.8.31: الشاشة بقت عمود واحد (الهيدر + المحتوى + شريط التابات) بارتفاع الشاشة، فمفيش أي بار ثابت فوق المحتوى ومفيش جسم الصفحة بيسكرول. مسافات النظام بتتحسب بـ max(base, inset) فمش بتتضاعف، والمحتوى بيسكرول لوحده جوه main. زائد كل اللي في 0.8.30 (مسافة نظام واحدة) و0.8.29 و0.8.28 و0.8.27 و0.8.26 و0.8.25 و0.8.23.",
+  "sha256": "fc871f4ef91d42c26efeff63eaa73f0662a30a412903f250f5fdea1f2e04dec4",
+  "notes": "0.8.32: إصلاح اختفاء أيقونة التطبيق وجملة «شات ومكالمات من غير نت» تحت شريط الحالة — التطبيق بقى يبلّغ النظام إنه يستخدم منطقة النوتش، فحدود الشريط اللي بتوصل للواجهة بقت الارتفاع الحقيقي كامل والهيدر بقى ينزل تحته صح. وشريط التابات بقى أقرب لأزرار النظام بمسافة صغيرة طبيعية. زائد كل اللي في 0.8.31 (عمود flex واحد) و0.8.30 و0.8.29.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/meet-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/archive/0.8.31/meet-0.8.31.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/archive/0.8.32/meet-0.8.32.apk"
 }
