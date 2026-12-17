@@ -1,9 +1,9 @@
 {
-  "versionCode": 68,
-  "versionName": "0.8.39",
+  "versionCode": 69,
+  "versionName": "0.8.40",
   "size": 268244,
-  "sha256": "01aea3a8da22af58fc2fa9a22023f1d42b83dc682b0ceed44e0512531d584ec9",
-  "notes": "0.8.39: (1) زرار جديد «شارك التحديث على الشبكة (HTTP)» في تاب التحديث: سيرفر صغير على الشبكة المحلية بيخدم ملف التطبيق نفسه، محمي بكود 6 أرقام، وبيعرض الرابط والكود وتقدر تنسخهم — شغال من غير نت خالص. (2) زرار «ابعت التقرير على قناة ntfy» في التشخيص: بيبعت تقرير تقني (نسخة/شاشة/حدود/فحوصات/آخر أخطاء) بضغطة، ولو مفيش نت بيقول والبديل ينسخ التقرير. «ابعت التحديث لجهاز على الشبكة» القديم زي ما هو. زائد كل اللي في 0.8.38 و0.8.37.",
+  "sha256": "853106269ebafd4a1adfdc3ab025eaec63b6851fe12e0bc3ec611ee2f4e522c5",
+  "notes": "0.8.40: إصلاح تركيب HTML — لما اتشالت بطاقة تأكيد الأرقام في 0.8.37 اتشالت معاها قفلة </div> بالغلط، فبانل الفيديو (#callpanel) بقى بره سكشن الشات والوسوم مش متوازنة (130 قفلة مقابل 129 فتحة). دلوقتي متوازنة 129/129 والبانل رجع جوه سكشن الشات زي الأصل. مفيش أي تغيير في الشكل أو الوظايف: سيرفر المشاركة على الشبكة وزرار ntfy و«ابعت التحديث لجهاز على الشبكة» كله زي 0.8.39.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/meet-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/archive/0.8.39/meet-0.8.39.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/archive/0.8.40/meet-0.8.40.apk"
 }
