@@ -1,9 +1,9 @@
 {
-  "versionCode": 16,
-  "versionName": "0.1.15",
+  "versionCode": 18,
+  "versionName": "0.1.17",
   "size": 173334,
-  "sha256": "b96cccf0fa9a8be53551c1e35ba5ab3727bd32b3a0fcf8c3032562a16d53f55c",
-  "notes": "0.1.15: الصفحة مابقتش تنط لفوق مع كل زرار، و«اتشرى» بقى بيعمل مصروف حقيقي ويتخصم، ومعاه زرار «تراجع عن الشراء».",
+  "sha256": "ffe93755ff2b9ec4e4b9187c46e31bd8975fec84dd224900e30e37615384238f",
+  "notes": "0.1.17: المزامنة بقت تشتغل بين جهازين على نفس النسخة — السيرفر بيبعت الحزمة الجاهزة، والدمج بقبل الشكل القديم، وكل جهاز ليه معرّف فمابيزامنش نفسه، والسجل بيقول شكل اللي وصل.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.15/flousy-0.1.15.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.17/flousy-0.1.17.apk"
 }
