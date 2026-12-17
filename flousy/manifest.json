@@ -1,9 +1,9 @@
 {
-  "versionCode": 20,
-  "versionName": "0.1.19",
+  "versionCode": 21,
+  "versionName": "0.1.20",
   "size": 181526,
-  "sha256": "d8e5e660f94cce27180157c7afc2a5e82bcf72a2823dda56f31ef6410fd93615",
-  "notes": "0.1.19: من الإعدادات تقدر تبعت التحديث للتليفون التاني على نفس الراوتر. اضغط «انسخ العنوان» وافتحه على التليفون التاني فينزّل الملف ويثبّته، أو اكتب العنوان والكود جوه التطبيق واضغط «نزّل من الشبكة». نفس كود المزامنة، ومفيش نت مطلوب.",
+  "sha256": "114aa040eff54ed3c453a7834c20c918571e25a7f00076780144a37780d1818b",
+  "notes": "0.1.20: زرار «دفعت» في تاب الالتزامات بقى بيعمل الحاجتين مع بعض. الدفعة بتتسجل مصروف واحد في تاب المصاريف بتاريخ اليوم، وبتتخصم من دخل الشهر على طول، والدفعة بتتعلم مدفوعة. ولو غلطت، فيه «متدفعتش» في تاب المصاريف بيرجّع كل حاجة زي ما كانت. وكمان أي حذف بقى بيقولك حصل إيه.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.19/flousy-0.1.19.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.20/flousy-0.1.20.apk"
 }
