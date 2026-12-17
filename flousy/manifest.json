@@ -1,9 +1,9 @@
 {
-  "versionCode": 18,
-  "versionName": "0.1.17",
-  "size": 173334,
-  "sha256": "ffe93755ff2b9ec4e4b9187c46e31bd8975fec84dd224900e30e37615384238f",
-  "notes": "0.1.17: المزامنة بقت تشتغل بين جهازين على نفس النسخة — السيرفر بيبعت الحزمة الجاهزة، والدمج بقبل الشكل القديم، وكل جهاز ليه معرّف فمابيزامنش نفسه، والسجل بيقول شكل اللي وصل.",
+  "versionCode": 19,
+  "versionName": "0.1.18",
+  "size": 177430,
+  "sha256": "1d8b9e0787d0a010810fea566e705e26386671dba96025b82c1c038e796fa596",
+  "notes": "0.1.18: زرار «ابعت التقرير» بيبعت تقرير التشخيص على قناة ntfy بضغطة، ومعاه وقت الإرسال ورقم الرسالة، وخيارات النسخ والمشاركة زي ما هي.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.17/flousy-0.1.17.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.18/flousy-0.1.18.apk"
 }
