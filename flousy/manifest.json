@@ -1,9 +1,9 @@
 {
-  "versionCode": 21,
-  "versionName": "0.1.20",
+  "versionCode": 22,
+  "versionName": "0.1.21",
   "size": 181526,
-  "sha256": "114aa040eff54ed3c453a7834c20c918571e25a7f00076780144a37780d1818b",
-  "notes": "0.1.20: زرار «دفعت» في تاب الالتزامات بقى بيعمل الحاجتين مع بعض. الدفعة بتتسجل مصروف واحد في تاب المصاريف بتاريخ اليوم، وبتتخصم من دخل الشهر على طول، والدفعة بتتعلم مدفوعة. ولو غلطت، فيه «متدفعتش» في تاب المصاريف بيرجّع كل حاجة زي ما كانت. وكمان أي حذف بقى بيقولك حصل إيه.",
+  "sha256": "182380be716fbc8da831b13a0b1f317f214028b3c46a1b7911da9de1539f302a",
+  "notes": "0.1.21: تاب الالتزامات اتظبط، كل معطى في مربع لوحده بعنوان باين (الاسم، المبلغ، الدفعة، الحالة، التكرار، من، لحد). و«ضيف التزام» فيها دلوقتي بداية الالتزام ونهايته مع تاريخ الدفع. وتاب المصاريف فيه خانة تكتب فيها اسم المصروف لو مش موجود في الاقتراحات، والاسم بيتحفظ ويبقى اقتراح بعد كده.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.20/flousy-0.1.20.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.21/flousy-0.1.21.apk"
 }
