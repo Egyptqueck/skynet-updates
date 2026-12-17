@@ -1,9 +1,9 @@
 {
-  "versionCode": 69,
-  "versionName": "0.8.40",
-  "size": 268244,
-  "sha256": "853106269ebafd4a1adfdc3ab025eaec63b6851fe12e0bc3ec611ee2f4e522c5",
-  "notes": "0.8.40: إصلاح تركيب HTML — لما اتشالت بطاقة تأكيد الأرقام في 0.8.37 اتشالت معاها قفلة </div> بالغلط، فبانل الفيديو (#callpanel) بقى بره سكشن الشات والوسوم مش متوازنة (130 قفلة مقابل 129 فتحة). دلوقتي متوازنة 129/129 والبانل رجع جوه سكشن الشات زي الأصل. مفيش أي تغيير في الشكل أو الوظايف: سيرفر المشاركة على الشبكة وزرار ntfy و«ابعت التحديث لجهاز على الشبكة» كله زي 0.8.39.",
+  "versionCode": 70,
+  "versionName": "0.8.41",
+  "size": 272340,
+  "sha256": "424c97db3ab43196301fc453f711e6efe4656444bf3577253d1469f2b8269cf6",
+  "notes": "0.8.41: إصلاح تاب «أجهزة بعيدة (عبر الإنترنت)» من أصله. (1) كل قراءة كانت بتطلب العنوان من غير /json، فنتفاي كان بيرد HTML بدل JSON والتطبيق كان بيشوف «مفيش رسائل» دايمًا — ده كان بيكسر كمان استقبال عرض/رد الاتصال. (2) قناة التعارف بقت قناة عامة ثابتة (lamma-net-v1) بدل ما تكون متفرّعة من قناة التقارير بتاعة كل جهاز. (3) التاب بقى بيقول إنه محتاج نت، وبيعرض آخر إعلان وآخر قراءة وعدد الأجهزة الظاهرة، ونفس السطر دخل في تقرير ntfy. زائد كل اللي في 0.8.40.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/meet-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/archive/0.8.40/meet-0.8.40.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/archive/0.8.41/meet-0.8.41.apk"
 }
