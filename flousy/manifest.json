@@ -1,9 +1,9 @@
 {
-  "versionCode": 19,
-  "versionName": "0.1.18",
-  "size": 177430,
-  "sha256": "1d8b9e0787d0a010810fea566e705e26386671dba96025b82c1c038e796fa596",
-  "notes": "0.1.18: زرار «ابعت التقرير» بيبعت تقرير التشخيص على قناة ntfy بضغطة، ومعاه وقت الإرسال ورقم الرسالة، وخيارات النسخ والمشاركة زي ما هي.",
+  "versionCode": 20,
+  "versionName": "0.1.19",
+  "size": 181526,
+  "sha256": "d8e5e660f94cce27180157c7afc2a5e82bcf72a2823dda56f31ef6410fd93615",
+  "notes": "0.1.19: من الإعدادات تقدر تبعت التحديث للتليفون التاني على نفس الراوتر. اضغط «انسخ العنوان» وافتحه على التليفون التاني فينزّل الملف ويثبّته، أو اكتب العنوان والكود جوه التطبيق واضغط «نزّل من الشبكة». نفس كود المزامنة، ومفيش نت مطلوب.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.18/flousy-0.1.18.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.19/flousy-0.1.19.apk"
 }
