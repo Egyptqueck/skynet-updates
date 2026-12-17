@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "0.1.13",
+  "versionCode": 15,
+  "versionName": "0.1.14",
   "size": 173334,
-  "sha256": "9b0b05bfdb9b14c8b1d86b72d15b81798826bf3a9d6cae438aa8fb7e95283c9c",
-  "notes": "0.1.13: كل دفعة متكررة بقت لوحدها: اتدفعت / متأخرة / جاية، بالجنيه وبعدد الدفعات، ومن غير تحميل مزدوج.",
+  "sha256": "e57f0db542d4d799e50ace799bfd1193407627b48275d6e0ea528c9456599e91",
+  "notes": "0.1.14: المزامنة بتتجاهل الجهاز نفسه، وبتعرض كل الأجهزة اللي لقيتها وتختار منها، والسجل بيقول حجم اللي وصلك وحجم اللي هتبعته.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.13/flousy-0.1.13.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.14/flousy-0.1.14.apk"
 }
