@@ -1,9 +1,9 @@
 {
-  "versionCode": 62,
-  "versionName": "0.8.33",
+  "versionCode": 63,
+  "versionName": "0.8.34",
   "size": 268244,
-  "sha256": "0058e84ba39c589b25f8c32fa9f8077a98953b4e1baafc2f2907f4a79571e435",
-  "notes": "0.8.33: أيقونة التطبيق وجملة «شات ومكالمات من غير نت» رجعوا ظاهرين كاملين تحت شريط الحالة (التطبيق بقى يستخدم منطقة النوتش فالحد اللي بيوصله هو ارتفاع الشريط الحقيقي كامل)، وشريط التابات رجع لمسافة النظام كاملة فالليبلز كاملة ومقروءة وفوق أزرار النظام بمسافة 4 بكسل. زائد كل اللي في 0.8.32 و0.8.31 و0.8.30.",
+  "sha256": "37e872bfc9bfe4f9fd21cb9f34c5acc5f7cced25402cd5434db5bcc8857fe651",
+  "notes": "0.8.34: قياس حدود النظام اتغيّر من الأساس — التطبيق بقى edge-to-edge على كل الأجهزة، وحدود الشريط بتتقاس من الـWebView نفسه (شريط الحالة + النوتش فوق، وشريط التنقل تحت)، والشريطين بقوا شفافين فمفيش شريط أسود بيغطي الهيدر. وزوّدت سطر «حدود النظام» في تاب التشخيص. زائد كل اللي في 0.8.33 و0.8.32 و0.8.31.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/meet-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/archive/0.8.33/meet-0.8.33.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/archive/0.8.34/meet-0.8.34.apk"
 }
