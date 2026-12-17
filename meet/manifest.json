@@ -1,9 +1,9 @@
 {
-  "versionCode": 63,
-  "versionName": "0.8.34",
-  "size": 268244,
-  "sha256": "37e872bfc9bfe4f9fd21cb9f34c5acc5f7cced25402cd5434db5bcc8857fe651",
-  "notes": "0.8.34: قياس حدود النظام اتغيّر من الأساس — التطبيق بقى edge-to-edge على كل الأجهزة، وحدود الشريط بتتقاس من الـWebView نفسه (شريط الحالة + النوتش فوق، وشريط التنقل تحت)، والشريطين بقوا شفافين فمفيش شريط أسود بيغطي الهيدر. وزوّدت سطر «حدود النظام» في تاب التشخيص. زائد كل اللي في 0.8.33 و0.8.32 و0.8.31.",
+  "versionCode": 64,
+  "versionName": "0.8.35",
+  "size": 264148,
+  "sha256": "0cea1e46ca197d4873b8cc6fee24d822c61e20578f176ca27e10ddc5f46173a2",
+  "notes": "0.8.35: (1) حدود النظام بتتحول من بكسل لـdp مرة واحدة بس (قسمة على كثافة الشاشة)، وفوق بناخد الأكبر بين شريط الحالة والنوتش، وتحت شريط التنقل، والشريطين شفافين فمفيش شريط أسود بيغطي الهيدر، وسطر «حدود النظام» في التشخيص بيوري القيمتين dp وpx. (2) اتشال زرار «صوّر كل الشاشات» وزرار «ابعت الصور» وكل كود تصوير/رفع الصور والنصوص اللي بتتكلم عنهم — مفيش لقطات شاشة ولا رفع صور في التطبيق. التشخيص النصي والتقرير زي ما هما. زائد كل اللي في 0.8.34 و0.8.33.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/meet-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/archive/0.8.34/meet-0.8.34.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/archive/0.8.35/meet-0.8.35.apk"
 }
