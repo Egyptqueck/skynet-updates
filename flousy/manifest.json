@@ -1,9 +1,9 @@
 {
-  "versionCode": 24,
-  "versionName": "0.1.23",
-  "size": 185622,
-  "sha256": "00783cdae99d570e514b945ec92753c6098fb4aa680660b200c4e1e18df3074c",
-  "notes": "0.1.23: في الإعدادات خانة «مفتاح الإرسال» وزرار «ابعت كل المعطيات». الزرار بيبعت الدخل والمصاريف والالتزامات والعدادات وقايمة عايز أشتري، مشفّرة بالمفتاح اللي في الخانة، ومفيش أي حاجة بتتبعت من غيره.",
+  "versionCode": 25,
+  "versionName": "0.1.24",
+  "size": 193814,
+  "sha256": "b4cb6412452104b8cc06d8b0e8bda4dbdf0ad6de45ea207fe3f0f684b2c579b3",
+  "notes": "0.1.24: حسابات: كاش وكل بطاقة بحسابها، تحويل بينهم بخانة رسوم، وكل دخل ومصروف على حساب. وفصلنا قراية العداد (تقدير) عن الفاتورة الرسمية (اللي بتتدفع)، وفي زرار بيجيب الفواتير الرسمية من القناة.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.23/flousy-0.1.23.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.24/flousy-0.1.24.apk"
 }
