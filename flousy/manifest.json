@@ -1,9 +1,9 @@
 {
-  "versionCode": 25,
-  "versionName": "0.1.24",
+  "versionCode": 26,
+  "versionName": "0.1.25",
   "size": 193814,
-  "sha256": "b4cb6412452104b8cc06d8b0e8bda4dbdf0ad6de45ea207fe3f0f684b2c579b3",
-  "notes": "0.1.24: حسابات: كاش وكل بطاقة بحسابها، تحويل بينهم بخانة رسوم، وكل دخل ومصروف على حساب. وفصلنا قراية العداد (تقدير) عن الفاتورة الرسمية (اللي بتتدفع)، وفي زرار بيجيب الفواتير الرسمية من القناة.",
+  "sha256": "2c7d26aaf4903165b4600481c4e4e6ddbab0d6924b2599cccd31c0c4816af461",
+  "notes": "0.1.25: السيرفر بقى مابيفشلش لو المنفذ مشغول. بيقفل أي سيرفر قديم، ويجرّب 47824 و47825 لو 47823 مشغول، ويقول البورت اللي شغال عليه. وبيقفل السيرفر نظيف لما التطبيق يقفل.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.24/flousy-0.1.24.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.25/flousy-0.1.25.apk"
 }
