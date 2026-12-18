@@ -1,9 +1,9 @@
 {
-  "versionCode": 22,
-  "versionName": "0.1.21",
+  "versionCode": 23,
+  "versionName": "0.1.22",
   "size": 181526,
-  "sha256": "182380be716fbc8da831b13a0b1f317f214028b3c46a1b7911da9de1539f302a",
-  "notes": "0.1.21: تاب الالتزامات اتظبط، كل معطى في مربع لوحده بعنوان باين (الاسم، المبلغ، الدفعة، الحالة، التكرار، من، لحد). و«ضيف التزام» فيها دلوقتي بداية الالتزام ونهايته مع تاريخ الدفع. وتاب المصاريف فيه خانة تكتب فيها اسم المصروف لو مش موجود في الاقتراحات، والاسم بيتحفظ ويبقى اقتراح بعد كده.",
+  "sha256": "b600b5cd2daa4c86a332faed65b362117c32ed57270648ad9839e6ab52fab26c",
+  "notes": "0.1.22: زرار «ابعت التقرير» بقى يبعت آخر سطور السجل بس في حدود حجم الرسالة، فمش هيفشل تاني بحجم كبير. والسجل مبقاش يتملي بسطر «لقيت جهاز» كل شوية. واسم النسخة في السجل بقى «0.1.22 (23)».",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.21/flousy-0.1.21.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.22/flousy-0.1.22.apk"
 }
