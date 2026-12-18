@@ -1,9 +1,9 @@
 {
-  "versionCode": 27,
-  "versionName": "0.1.26",
-  "size": 193814,
-  "sha256": "8987ebd290ccf1315a15d79ecef57ca3457b31c46e0d61f96e87ec9abc9ce003",
-  "notes": "0.1.26: الكاش في إيدك بقى أول رقم وأكبر رقم في النظرة العامة، وتحته اللي على البطاقات والإجمالي. وزرار + عائم في كل الشاشات بيسجل مصروف في تلات خطوات، وجنبه + دخل. والتوقعات بقت من مصاريفك الحقيقية آخر ٣٠ يوم والتزاماتك، ولو البيانات أقل من أسبوعين بيقولك إنها لسه قليلة.",
+  "versionCode": 29,
+  "versionName": "0.1.28",
+  "size": 197910,
+  "sha256": "d4a883670465ed5416db89873323fd86141ac82f306c0eac9c0d4e914fc86d7a",
+  "notes": "0.1.28: زرار + العائم بقى ليه مساحة في آخر كل تاب فمش بيغطي أي زرار. الكهربا من جدول الطاقة الرسمي الجديد (طاقة بس، من غير رسوم ولا دمغة ولا ضريبة بتتضاف لوحدها)، والمياه من جدول شركة المياه الرسمي. وزيادة في نفس التاب: حاسبة بوتاجاز ٣٠٠ للأسطوانة ١٢.٥ كجم، وحاسبة غاز طبيعي ٦/٨/١٢ للمتر.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.26/flousy-0.1.26.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.28/flousy-0.1.28.apk"
 }
