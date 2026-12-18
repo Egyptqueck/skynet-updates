@@ -1,9 +1,9 @@
 {
-  "versionCode": 26,
-  "versionName": "0.1.25",
+  "versionCode": 27,
+  "versionName": "0.1.26",
   "size": 193814,
-  "sha256": "2c7d26aaf4903165b4600481c4e4e6ddbab0d6924b2599cccd31c0c4816af461",
-  "notes": "0.1.25: السيرفر بقى مابيفشلش لو المنفذ مشغول. بيقفل أي سيرفر قديم، ويجرّب 47824 و47825 لو 47823 مشغول، ويقول البورت اللي شغال عليه. وبيقفل السيرفر نظيف لما التطبيق يقفل.",
+  "sha256": "8987ebd290ccf1315a15d79ecef57ca3457b31c46e0d61f96e87ec9abc9ce003",
+  "notes": "0.1.26: الكاش في إيدك بقى أول رقم وأكبر رقم في النظرة العامة، وتحته اللي على البطاقات والإجمالي. وزرار + عائم في كل الشاشات بيسجل مصروف في تلات خطوات، وجنبه + دخل. والتوقعات بقت من مصاريفك الحقيقية آخر ٣٠ يوم والتزاماتك، ولو البيانات أقل من أسبوعين بيقولك إنها لسه قليلة.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.25/flousy-0.1.25.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.26/flousy-0.1.26.apk"
 }
