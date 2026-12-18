@@ -1,9 +1,9 @@
 {
-  "versionCode": 23,
-  "versionName": "0.1.22",
-  "size": 181526,
-  "sha256": "b600b5cd2daa4c86a332faed65b362117c32ed57270648ad9839e6ab52fab26c",
-  "notes": "0.1.22: زرار «ابعت التقرير» بقى يبعت آخر سطور السجل بس في حدود حجم الرسالة، فمش هيفشل تاني بحجم كبير. والسجل مبقاش يتملي بسطر «لقيت جهاز» كل شوية. واسم النسخة في السجل بقى «0.1.22 (23)».",
+  "versionCode": 24,
+  "versionName": "0.1.23",
+  "size": 185622,
+  "sha256": "00783cdae99d570e514b945ec92753c6098fb4aa680660b200c4e1e18df3074c",
+  "notes": "0.1.23: في الإعدادات خانة «مفتاح الإرسال» وزرار «ابعت كل المعطيات». الزرار بيبعت الدخل والمصاريف والالتزامات والعدادات وقايمة عايز أشتري، مشفّرة بالمفتاح اللي في الخانة، ومفيش أي حاجة بتتبعت من غيره.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.22/flousy-0.1.22.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.23/flousy-0.1.23.apk"
 }
