@@ -1,9 +1,9 @@
 {
-  "versionCode": 30,
-  "versionName": "0.1.29",
-  "size": 197910,
-  "sha256": "428a2721e92f4b3b8f9a02afbb87b35c5381ab119fb72023adb2b4acd5fc212c",
-  "notes": "0.1.29: التحديث بين الجهازين بقى لوحده. زرار واحد بيدوّر على الأجهزة على الشبكة ويعرض كل واحد باسمه ونسخته وحالته، والأقدم بينزّل الـAPK من الأحدث لوحده وبيطلع زرار تثبيت واحد. البحث بيشتغل صامت عند فتح التطبيق وكل دقيقة وهو مفتوح وعند فتح الإعدادات. لو الكود مختلف بيقولك، والخانة اليدوية فضلت خطة ب.",
+  "versionCode": 31,
+  "versionName": "0.1.30",
+  "size": 202006,
+  "sha256": "a2fe6e5ee14079f232cb66b3da6ba09cb9ebb3016b94992092d6307b6a2ba746",
+  "notes": "0.1.30: إصلاح مشكلة التكرار. الدمج بقى مابيضيّعش بنود المصاريف المخصصة، ولو نفس القيد متسجل مرتين (بنفس المبلغ والتاريخ والبند) التطبيق بيلاقيه ويوريك العدد في كارت المزامنة، وتقدر تراجعه وتشيل الزيادة بضغطة واحدة بعد ما تشوف بالظبط إيه اللي هيتشال. المكرر اللي بيتشال بيتسجل كحذف فمابيرجعش من التليفون التاني.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.29/flousy-0.1.29.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.30/flousy-0.1.30.apk"
 }
