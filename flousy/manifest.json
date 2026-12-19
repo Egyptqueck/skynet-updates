@@ -1,9 +1,9 @@
 {
-  "versionCode": 29,
-  "versionName": "0.1.28",
+  "versionCode": 30,
+  "versionName": "0.1.29",
   "size": 197910,
-  "sha256": "d4a883670465ed5416db89873323fd86141ac82f306c0eac9c0d4e914fc86d7a",
-  "notes": "0.1.28: زرار + العائم بقى ليه مساحة في آخر كل تاب فمش بيغطي أي زرار. الكهربا من جدول الطاقة الرسمي الجديد (طاقة بس، من غير رسوم ولا دمغة ولا ضريبة بتتضاف لوحدها)، والمياه من جدول شركة المياه الرسمي. وزيادة في نفس التاب: حاسبة بوتاجاز ٣٠٠ للأسطوانة ١٢.٥ كجم، وحاسبة غاز طبيعي ٦/٨/١٢ للمتر.",
+  "sha256": "428a2721e92f4b3b8f9a02afbb87b35c5381ab119fb72023adb2b4acd5fc212c",
+  "notes": "0.1.29: التحديث بين الجهازين بقى لوحده. زرار واحد بيدوّر على الأجهزة على الشبكة ويعرض كل واحد باسمه ونسخته وحالته، والأقدم بينزّل الـAPK من الأحدث لوحده وبيطلع زرار تثبيت واحد. البحث بيشتغل صامت عند فتح التطبيق وكل دقيقة وهو مفتوح وعند فتح الإعدادات. لو الكود مختلف بيقولك، والخانة اليدوية فضلت خطة ب.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.28/flousy-0.1.28.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.29/flousy-0.1.29.apk"
 }
