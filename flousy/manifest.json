@@ -1,9 +1,9 @@
 {
-  "versionCode": 31,
-  "versionName": "0.1.30",
-  "size": 202006,
-  "sha256": "a2fe6e5ee14079f232cb66b3da6ba09cb9ebb3016b94992092d6307b6a2ba746",
-  "notes": "0.1.30: إصلاح مشكلة التكرار. الدمج بقى مابيضيّعش بنود المصاريف المخصصة، ولو نفس القيد متسجل مرتين (بنفس المبلغ والتاريخ والبند) التطبيق بيلاقيه ويوريك العدد في كارت المزامنة، وتقدر تراجعه وتشيل الزيادة بضغطة واحدة بعد ما تشوف بالظبط إيه اللي هيتشال. المكرر اللي بيتشال بيتسجل كحذف فمابيرجعش من التليفون التاني.",
+  "versionCode": 32,
+  "versionName": "0.1.31",
+  "size": 202071,
+  "sha256": "e801f8736f815143fdeab3ba2bbda1e71ee736069f1327aa355c513de104349a",
+  "notes": "0.1.31: لقيت مسار حقيقي بيعمل تكرار في المصاريف. لو نفس الفاتورة الرسمية اتجابت على التليفونين، كان بيتعملها نسختين بإتنين id، والمزامنة بتحتفظ بالاتنين فالشهر بيتحسب مرتين. دلوقتي بيتحولوا لفاتورة واحدة (الأقدم id بيفضل، والمدفوعة بتغلب) ونفس الحكاية في قرايات العداد المتكررة. وكمان أداة مراجعة القيود المتكررة اللي في 0.1.30.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.30/flousy-0.1.30.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.31/flousy-0.1.31.apk"
 }
