@@ -1,9 +1,9 @@
 {
-  "versionCode": 39,
-  "versionName": "0.1.38",
+  "versionCode": 40,
+  "versionName": "0.1.39",
   "size": 210198,
-  "sha256": "fd24d80e0f96287e493a292857a90ea75c5be3582dc725b01e3b8293ba2f50e8",
-  "notes": "0.1.38: الفاتورة الحقيقية مقابل التقدير. أي فاتورة حقيقية كتبها بنفسه أو وصلت من البوابة بقت التزام، والقراية بقت تقدير في التوقعات بس. لو فيه فاتورة حقيقية لنفس الشهر، تقدير الشهر ده مابيتحسبش معاها عشان مايتحسبش مرتين. ونافذة انتظار التحليل بقت حوالي 8 دقايق بمهل متزايدة، ولما يفتح التطبيق أو يرجع من الخلفية بيقرا القناة مرة لوحده لو فيه مزامنة من غير تحليل مطابق، من غير أي سحب في الخلفية. القرايات والفواتير القديمة كلها باقية زي ما هي.",
+  "sha256": "52020ddf3e29f99b73b3afc196b53ba76a1b3f5d298f93e3224c6de30cabb206",
+  "notes": "0.1.39: تعديل سعر الغرض في «عايز اشتري» بقى شغال. خانة السعر وتاريخه بتفتح جوه الغرض نفسه اللي بيدوس عليه، مش فوق في أول التاب، وبتتحفظ وبتظهر في سطره وفي الإجمالي وفي المعطيات. والسعر صفر مابيتحفظش.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.38/flousy-0.1.38.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.39/flousy-0.1.39.apk"
 }
