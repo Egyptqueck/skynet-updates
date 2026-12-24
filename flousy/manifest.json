@@ -1,9 +1,9 @@
 {
-  "versionCode": 35,
-  "versionName": "0.1.34",
+  "versionCode": 36,
+  "versionName": "0.1.35",
   "size": 206102,
-  "sha256": "ffec47566e0b85e5d79e42d1b5554320118901a8779493c8b8caa0bee64c7e81",
-  "notes": "0.1.34: زرار «مزامنة» في الشاشة الأولى وكارت «آخر تحليل». المزامنة بتبعت ملخص أرقامك مشفر بنفس مفتاح «ابعت كل المعطيات» وبتجيب آخر تحليل بنشره أنا، ولو مفيش جديد بيقول «مفيش تحليل جديد». والتطبيق بيحسب لوحده وبدون نت: مصاريف الشهر مقابل اللي قبله، وأكبر بند، واللي جاي في 30 يوم، وتقسيمة مقترحة محسوبة من المتاح بعد التزامات الشهر ومكتوب جنبها الحساب. ومفيش أي بيانات قديمة اتغيرت، والقنوات القديمة شغالة زي ما هي.",
+  "sha256": "24f7c38a027c47e68b4bbf6479e4748ed0b7c6cd0feb4a2148e497bd48578e84",
+  "notes": "0.1.35: إصلاح قراءة التحليل. لو القناة فيها أكتر من رسالة بنفس العنوان، التطبيق بقى يجمّع أجزاء كل رسالة لوحدها ويفتحها بس لما تكون كاملة وبالترتيب، ولو جزء ناقص يتجاهل الرسالة كلها، ولو رسالة مابتفتحش يكمل على اللي قبلها. ومفيش أي تغيير في الفواتير ولا في البيانات.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.34/flousy-0.1.34.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.35/flousy-0.1.35.apk"
 }
