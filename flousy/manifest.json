@@ -1,9 +1,9 @@
 {
-  "versionCode": 40,
-  "versionName": "0.1.39",
-  "size": 210198,
-  "sha256": "52020ddf3e29f99b73b3afc196b53ba76a1b3f5d298f93e3224c6de30cabb206",
-  "notes": "0.1.39: تعديل سعر الغرض في «عايز اشتري» بقى شغال. خانة السعر وتاريخه بتفتح جوه الغرض نفسه اللي بيدوس عليه، مش فوق في أول التاب، وبتتحفظ وبتظهر في سطره وفي الإجمالي وفي المعطيات. والسعر صفر مابيتحفظش.",
+  "versionCode": 41,
+  "versionName": "0.1.40",
+  "size": 214294,
+  "sha256": "65c2e201a1d79240a12ed3f8e6b0599e0537825ad0dc51245be6a6a38bf8d02f",
+  "notes": "0.1.40: التحليل بيظهر لوحده صح. ختم المزامنة بقى بيتثبت بس لما المعطيات توصل فعلًا، ولو الإرسال فشل التطبيق بيرجع لآخر مزامنة ناجحة، وبيقول «المزامنة ما وصلتش للسيرفر» بدل ما يفضل مستني، والتحليل المطابق بيرجع يظهر. وبيستبدل التحليل الأقدم اللي بنفس اليوم. ولما الكارت يبقى مستني والتطبيق مفتوح بيراجع القناة كل ٩٠ ثانية لحد ربع ساعة وبعدها بيقف. كمان فاحص التكرار بقى يشمل التحويلات: لو فيه تحويلين متطابقين بيظهر «قيود متكررة» وزرار شيل الزيادة، ومابيمسحش حاجة لوحده.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.39/flousy-0.1.39.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.40/flousy-0.1.40.apk"
 }
