@@ -1,9 +1,9 @@
 {
-  "versionCode": 37,
-  "versionName": "0.1.36",
-  "size": 206102,
-  "sha256": "18e09924e562d465affcc10945ab87b3583b434e7dac8c4123bbaacff48b3322",
-  "notes": "0.1.36: تعديل الالتزامات وحذف الفواتير. بقى في زرار «تعديل» على كل كارت التزام بيفتح الاسم والمبلغ والتاريخ والتكرار، واللي بيعدّله في الالتزامات بيتغيّر في تاب كهربا ومياه والعكس، والمبلغ الرسمي للفاتورة بيفضل محفوظ كسجل. وفي زرار «حذف الفاتورة» بتأكيد، بيشيل الفاتورة والتزامها ومصروفها، ومابيرجعش من التليفون التاني. ودفعات قديمة ومصاريف مسجلة قبل كده مابتتلمسش.",
+  "versionCode": 38,
+  "versionName": "0.1.37",
+  "size": 210198,
+  "sha256": "fecf2a4b6cbbee500673c9bf4af6f58cddfc6c32d627b5ebd0edbb98d9b9571e",
+  "notes": "0.1.37: دورة المزامنة اتظبطت. «مزامنة» بقت تبعت كل المعطيات (نفس اللي بيبعته «ابعت كل المعطيات») بعنوان «فلوسي — مزامنة» ووقت الإرسال، وبعدها الكارت بيدخل «التحليل بيتجهز» بدل ما يعرض تحليل قديم. التحليل بيظهر بس لو اتعمل على آخر مزامنة أو أحدث، والكارت بيكتب «آخر مزامنة» و«التحليل على مزامنة». ولو مفيش تحليل جديد بيسيب الحالة «بيتجهز» لحد الضغط الجاي.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.36/flousy-0.1.36.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.37/flousy-0.1.37.apk"
 }
