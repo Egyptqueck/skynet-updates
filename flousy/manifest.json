@@ -1,9 +1,9 @@
 {
-  "versionCode": 44,
-  "versionName": "0.1.43",
+  "versionCode": 45,
+  "versionName": "0.1.44",
   "size": 218390,
-  "sha256": "72273a5d5673e4a4f9d2e28df449d70e22f088e968ecd8b38711c1c9396a2af0",
-  "notes": "0.1.43: تحويل قديم بقى ينفع يتعدل. كل تحويل مسجل ليه «تعديل» في تاب الحسابات وفي سطر الرسوم في المصاريف، والنموذج بيفتح بالمبلغ والرسوم والحسابين زي ما هما. وتصفير الرسوم بيحفظ فعلًا وبيظبط رصيد الحسابين. وسطر الرسوم في المصاريف بقى فيه «حذف الرسوم» و«تعديل»، بدل «حذف» اللي مكانش بيعمل حاجة.",
+  "sha256": "2bcf0dff77bb84547bdc25ee142b21d081acc4f784965a33f15d04b41227ffdc",
+  "notes": "0.1.44: النظرة العامة اترتبت من جديد: كاش في إيدك، وتحته حساباتي، وبعدها أرقام الشهر في سطر واحد، وبعدها المستحق (المتأخر واللي جاي، أول ٣، وكل واحد ليه زرار «دفعت»)، وبعدها آخر تحليل مطوي، وتوقعات الشهر تحت خالص. والتحويلات بقت مطوية في كارت الحسابات، والتقسيمة مطوية، ومفيش رقم متكرر في الشاشة. مفيش حاجة اتشالت من الوظايف.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.43/flousy-0.1.43.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.44/flousy-0.1.44.apk"
 }
