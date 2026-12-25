@@ -2,7 +2,7 @@
   "versionCode": 36,
   "versionName": "0.32.0",
   "size": 3413362,
-  "sha256": "142500edb05370aff490c0d93e975f7bb5798d4774af682698955e82703287b2",
+  "sha256": "0909741d21830875c63f149f29cd2325377bd9b5a2218eef087c53c7024b8080",
   "notes": "نسخة موقّعة بمفتاح جديد يتحفظ عندنا. فيها نقل النسخة لتليفون تاني على نفس الشبكة من غير نت، وزرار «ابعت التقرير»، واستيراد ملف ملاحظات النسخة 0.28.0. محتاجة تثبيت مرة واحدة بعد إزالة القديمة.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-latest.apk",
   "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-0.32.0.apk"
