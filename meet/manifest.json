@@ -1,9 +1,9 @@
 {
-  "versionCode": 85,
-  "versionName": "0.8.56",
+  "versionCode": 86,
+  "versionName": "0.8.57",
   "size": 301012,
-  "sha256": "243da5d3a9596176568aab6cd866b204b89d34c173cabc6b40bfc7ab72959a05",
-  "notes": "0.8.56: إصلاح الفيديو في تاب «بعيد» — تفعيل المكالمة (مايك وكاميرا) أول ما الاتصال يقوم، وربط المسارات الواردة، وتحويل مسارات الرد لـsendrecv عشان الفيديو يتبعت في الاتجاهين، وإصلاح setParameters. باقي إصلاح الأمان زي ما هو: مفيش تسليم تلقائي.",
+  "sha256": "c065b92fabb81e3fc94a45e505a7597e35b772ffdbdc2669f3c9002d32f3d9af",
+  "notes": "0.8.57: مكالمة بعيدة أصلب — دعم relay (TURN) بإعدادات في تاب «بعيد»، عدّ أنواع المسارات (محلي/خارجي/relay)، سبب فشل بجملة واحدة، وإعادة محاولة تلقائية ٣ مرات. مسارات الفيديو في الاتجاهين من 0.8.56. مفيش تسليم تلقائي.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/meet-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/archive/0.8.56/meet-0.8.56.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/meet/archive/0.8.57/meet-0.8.57.apk"
 }
