@@ -1,9 +1,9 @@
 {
-  "versionCode": 35,
-  "versionName": "0.31.0",
-  "size": 3421578,
-  "sha256": "4e3c26f4b09beb65c1732766cddb1dac024c71ba58671e22b9e18f98a600d48c",
-  "notes": "نسخة جديدة بمفتاح توقيع جديد، فمحتاجة تثبيت مرة واحدة بعد إزالة القديمة. فيها: نقل النسخة لتليفون تاني على نفس الشبكة من غير نت، وزرار «ابعت التقرير»، واستيراد الملاحظات زي ما هو.",
+  "versionCode": 36,
+  "versionName": "0.32.0",
+  "size": 3413362,
+  "sha256": "142500edb05370aff490c0d93e975f7bb5798d4774af682698955e82703287b2",
+  "notes": "نسخة موقّعة بمفتاح جديد يتحفظ عندنا. فيها نقل النسخة لتليفون تاني على نفس الشبكة من غير نت، وزرار «ابعت التقرير»، واستيراد ملف ملاحظات النسخة 0.28.0. محتاجة تثبيت مرة واحدة بعد إزالة القديمة.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/archive/0.31.0/skynet-latest.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/archive/0.32.0/skynet-latest.apk"
 }
