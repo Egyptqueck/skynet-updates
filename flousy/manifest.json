@@ -1,9 +1,9 @@
 {
-  "versionCode": 43,
-  "versionName": "0.1.42",
+  "versionCode": 44,
+  "versionName": "0.1.43",
   "size": 218390,
-  "sha256": "b7f383b8dd5d0daff955a6129d0865d2a47990505134dbbce4b83638d9bbb89a",
-  "notes": "0.1.42: التحويل بقى يسأل الرسوم اتخصمت من المبلغ ولا اتدفعت لوحدها، والرصيد بيتحسب على حسب الإجابة. وكل حساب فيه زرار «كشف» يوريك كل بند دخل أو خرج منه بالتاريخ والرصيد بعده، وخانة تكتب فيها رقم البنك وسطر بيحسب الفرق لوحده. والمزامنة بقت تنقل حساب الدفعة كمان، ولو التليفونين مختلفين بيسأل ومابيغيّرش حاجة. ودمج الفواتير الرسمية المكررة بقى سؤال قبل الدمج مش تلقائي.",
+  "sha256": "72273a5d5673e4a4f9d2e28df449d70e22f088e968ecd8b38711c1c9396a2af0",
+  "notes": "0.1.43: تحويل قديم بقى ينفع يتعدل. كل تحويل مسجل ليه «تعديل» في تاب الحسابات وفي سطر الرسوم في المصاريف، والنموذج بيفتح بالمبلغ والرسوم والحسابين زي ما هما. وتصفير الرسوم بيحفظ فعلًا وبيظبط رصيد الحسابين. وسطر الرسوم في المصاريف بقى فيه «حذف الرسوم» و«تعديل»، بدل «حذف» اللي مكانش بيعمل حاجة.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.42/flousy-0.1.42.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.43/flousy-0.1.43.apk"
 }
