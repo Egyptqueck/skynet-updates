@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "0.3.0",
+  "versionCode": 13,
+  "versionName": "0.3.1",
   "size": 66081,
-  "sha256": "0f1583986dee859be9485b6e2c46aa91b507f5f56b221638ca5ce10a7778b18f",
-  "notes": "0.3.0: مؤشرات التقدم بقت ظاهرة في كل التابات (شريط تحت شريط التابات) ومش محتاجة تفتح تاب معين — شريط دائري و«بيحمّل…» أول ما أي عملية تبدأ، ونسبة لما تكون معروفة. قايمة التطبيقات بقت بتحمّل في الخلفية مع مؤشر وعدّاد «N تطبيق متثبت»، وأيقوناتها متخزنة فالسكرول مابقاش بيتلخبط. ونفس الحاجة في قايمة الرسايل وفحص القناة وفحص التحديث.",
+  "sha256": "27dc3df0db0e476b83ff82b5ccf256c0c89b000ac3fb87c39c5fc75550861c56",
+  "notes": "0.3.1: سحب الأوامر بقى فوري. التطبيق بيفتح اتصال مفتوح على القناة وهو مفتوح في المقدمة، فأي أمر بيتنفذ في أقل من ثانية بدل ما يستنى ٥ دقايق. وأول ما تفتح التطبيق بيسحب على طول. والأوامر بقت تتبعت بأعلى أولوية (5). لو التطبيق في الخلفية لسه بيستنى الدورة العادية — عشان البطارية.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.3.0/rasaily-0.3.0.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.3.1/rasaily-0.3.1.apk"
 }
