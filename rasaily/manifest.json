@@ -1,9 +1,9 @@
 {
-  "versionCode": 38,
-  "versionName": "0.5.6",
+  "versionCode": 39,
+  "versionName": "0.5.7",
   "size": 86695,
-  "sha256": "24a5202f2e21cde6786214ee701542b26b897d3bb17fef6801bc86599bb00d18",
-  "notes": "0.5.6: ime_type بقى بيمسح الحقل الأول (select all + delete + deleteSurroundingText) وبعدين يكتب، فمفيش نص متكرر. وأمر جديد clear_field لمسح الحقل لوحده. (الكتابة بتراكم كانت بتخلي النص يتكرر مرتين.)",
+  "sha256": "8dc8ce9cf4728a59a36cfa5da07af9839638b60f73d0a64e7dcb05aa6975197d",
+  "notes": "0.5.7: (١) فقاعة عائمة «رسايلي شغال» فوق أي تطبيق (SYSTEM_ALERT_WINDOW) — وجودها بيخلي النظام يحتفظ بالعملية حيّة، والسمّاع يستقبل كل الأوامر فورًا والتطبيق في الخلفية. زرار «فعّل الفقاعة العائمة» في تاب القناة. (٢) كل أمر فيه expect_pkg بيتأكد إن التطبيق المطلوب في المقدمة ويرجّعه الأول لو مش هو. (٣) التقرير بقى فيه overlay_on و overlay_allowed و overlay_error. (٤) لوحة المفاتيح: زوايا دائرية وأزرار رمادية وخلفية غامقة زي Gboard.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.6/rasaily-0.5.6.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.7/rasaily-0.5.7.apk"
 }
