@@ -1,9 +1,9 @@
 {
-  "versionCode": 24,
-  "versionName": "0.4.2",
+  "versionCode": 25,
+  "versionName": "0.4.3",
   "size": 78433,
-  "sha256": "aa97c56b7468ad6d4c753a24cc98adbdafb013b49bb2d6b527a92c3a9b2ccf60",
-  "notes": "0.4.2: الزرار مابقاش يكذب. حالة السمّاع بقت من النظام ومن نبض السيرفر مش من متغير محفوظ، وكل ضغطة بتعمل إيقاف ثم تشغيل، وبعد ٤ ثواني بيقول الحقيقة: «شغال ✓» أو «لسه مش شغال: السبب». والتقرير بقى فيه live_healthy و live_service من نظام التشغيل.",
+  "sha256": "8dd9eddfe39d7c97d5bcdef5e61495df968cbdeeb3c92568435da60ce4854bb2",
+  "notes": "0.4.3: (١) قناة الأوامر بقت على ntfy.envs.net كأساسي (هو اللي مش بيرفض) وntfy.sh احتياطي، والأوامر بتتبعت على السيرفرين مع بعض. (٢) مسار أوامر بديل من جيت هاب: التطبيق بيسحب ملف الأوامر من المستودع كل ٣٠ ثانية طول ما السمّاع شغال، وكمان أول ما يتفتح — يعني حتى لو كل سيرفرات ntfy وقعت الأوامر توصل. (٣) التقرير بقى فيه آخر نتيجة إرسال ووقت إعادة المحاولة عشان 429 يبان.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.4.2/rasaily-0.4.2.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.4.3/rasaily-0.4.3.apk"
 }
