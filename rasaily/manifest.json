@@ -1,9 +1,9 @@
 {
-  "versionCode": 22,
-  "versionName": "0.4.0",
-  "size": 74337,
-  "sha256": "be558a9aa2fdd95917cd4fe190725be79f32a4b3b11cd2eb82622c22ada84a5e",
-  "notes": "0.4.0: السمّاع الفوري بقى يفضل شغال: مفيش قفل تلقائي بعد ٣٠ دقيقة، بيرجع لوحده لو النظام قتله، وبيقوم تاني لو التطبيق اتشال من قائمة التطبيقات. زرار «استثني رسايلي من توفير البطارية» بيفتح شاشة الاستثناء في النظام. الشاشة بتقول «شغال من الساعة كذا». وكمان زرار «اختبر السمّاع» + آخر ١٠ أوامر وصلت + عنوان السمّاع بالظبط + رسالة واضحة لو إذن التثبيت ناقص.",
+  "versionCode": 23,
+  "versionName": "0.4.1",
+  "size": 78433,
+  "sha256": "40295f5e19a4ff3636c367f1601a83a501d31b41bb275ac8e5698543ee2fb06c",
+  "notes": "0.4.1: إصلاح السمّاع اللي كان بيقف ومش بيرجع. الزرار بقى بيعمل إعادة تشغيل حقيقية (يقفل الخدمة ويفتحها)، وحالة الخدمة بتتقرا من النظام مش من متغير جوه التطبيق. السمّاع بيعتبر نفسه (شغال) بس لو واصله نبض من السيرفر خلال ٣ دقايق، ولو وقف الـwatchdog بيرجّعه لوحده. الإشعار الدايم فيه زرار «إعادة تشغيل». والشاشة بتقول «شغال من الساعة كذا» أو «فشل: السبب».",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.4.0/rasaily-0.4.0.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.4.1/rasaily-0.4.1.apk"
 }
