@@ -1,9 +1,9 @@
 {
-  "versionCode": 18,
-  "versionName": "0.3.6",
+  "versionCode": 19,
+  "versionName": "0.3.7",
   "size": 74337,
-  "sha256": "bae399e7910d802aace0856cda86447644fd467052d149037c677d44b7714a9d",
-  "notes": "0.3.6: (١) الشاشة تفضل مولّعة طول تنفيذ تسلسل الأوامر وبعدها ترجع طبيعي (مهلة ٣ دقايق من آخر أمر، مش مفتاح دايم). (٢) قراءة لوحة المفاتيح: التطبيق بيعرف اللوحة ظاهرة ولا لأ ومين صاحبها وارتفاعها، ويقدر يفتحها ويقفلها، ويقرا نص الحقل اللي عليه التركيز. (٣) لوحة مفاتيح «رسايلي»: تكتب وتبعت Enter في أي تطبيق حتى لو شجرته مخبية (زي ChatGPT) — تفعّلها من تاب التحكم.",
+  "sha256": "3e9ba0fcaa58ebc16f0b3ccbbc95e7c4ba3f671fb0c54379f5e2a140c9d2cea3",
+  "notes": "0.3.7: إصلاحات للسمّاع الفوري — بقى بيسمع على السيرفرين مع بعض (ntfy.sh و ntfy.envs.net) بدل واحد بس، وتشغيل الخدمة على أندرويد 14+ بقى بيتسجل لو فشل. زرار السمّاع بقى يقولك بالظبط: شغال (وشوف الإشعار) ولا مشتغلش وليه.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.3.6/rasaily-0.3.6.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.3.7/rasaily-0.3.7.apk"
 }
