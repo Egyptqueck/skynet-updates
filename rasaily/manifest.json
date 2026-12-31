@@ -1,9 +1,9 @@
 {
-  "versionCode": 46,
-  "versionName": "0.5.14",
+  "versionCode": 47,
+  "versionName": "0.5.15",
   "size": 90791,
-  "sha256": "21fb9136f36477e864e84167997d0840d8055ce2073d05df56ae5f4eb6bd8a72",
-  "notes": "0.5.14: إصلاح تكرار تنفيذ الأوامر — الأمر كان بيوصل من سيرفرين ولكل واحد message id مختلف فكان بيتنفذ مرتين (ده سبب كتابة النص مرتين). بقى بيتنفذ مرة واحدة بالاعتماد على id الأمر نفسه. + إعادة محاولة اللقطة، الفقاعة من خدمة أمامية، حارس الباكدج، إلغاء الأوامر الأقدم من ٩٠ ثانية.",
+  "sha256": "51c3d72b8b4b2764268da7490f38ef329f5a77588e094acd16fee81f98ee1bdf",
+  "notes": "0.5.15 (أمان): أي أمر كتابة أو ضغط لازم يكون معاه expect_pkg، والتطبيق بيرفض الأمر (ok:false, reason:wrong_package أو missing_expect_pkg) لو التطبيق اللي في المقدمة مش المطلوب — قبل التنفيذ وبعد كمان جوه الكتابة نفسها. عشان الكتابة ماتروحش لتطبيق تاني بالغلط. + إصلاح تكرار تنفيذ الأوامر (0.5.14) + الفقاعة من خدمة أمامية + إعادة محاولة اللقطة.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.14/rasaily-0.5.14.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.15/rasaily-0.5.15.apk"
 }
