@@ -1,9 +1,9 @@
 {
-  "versionCode": 37,
-  "versionName": "0.5.5",
+  "versionCode": 38,
+  "versionName": "0.5.6",
   "size": 86695,
-  "sha256": "e3427f9ac9399c9c47136fdc20ae5e6e1df7cfb8cd2a5947724c437e4ea3b6c7",
-  "notes": "0.5.5: (١) فلتر الأوامر بقى شغال في المسار الفوري كمان — cancel_pending مابقاش يترفض، والأوامر القديمة بتتلغي. (٢) لو خدمة التحكم مش متصلة، إشعار السمّاع بيقولها بالحرف وفيه زرار «إعادة توصيل خدمة التحكم» بيفتح شاشة إمكانية الوصول. (٣) تسجيل آخر خطأ تنفيذ أمر في التقرير (cmd_error). (٤) لوحة المفاتيح بقت بتخطيط Gboard: صف أرقام ١٢٣٤٥٦٧٨٩٠@، ٣ صفوف حروف عربي بنفس الترتيب، وصف سفلي (@?! / تبديل اللغة / ، / مسافة / . / ⏎)، وشريط أدوات فوق (⚙ GIF 🙂 تحويل لصق 🌐)، وزرار «إرسال» و«مسح الحقل» بتاع رسايلي في صف فوق اللوحة.",
+  "sha256": "24a5202f2e21cde6786214ee701542b26b897d3bb17fef6801bc86599bb00d18",
+  "notes": "0.5.6: ime_type بقى بيمسح الحقل الأول (select all + delete + deleteSurroundingText) وبعدين يكتب، فمفيش نص متكرر. وأمر جديد clear_field لمسح الحقل لوحده. (الكتابة بتراكم كانت بتخلي النص يتكرر مرتين.)",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.5/rasaily-0.5.5.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.6/rasaily-0.5.6.apk"
 }
