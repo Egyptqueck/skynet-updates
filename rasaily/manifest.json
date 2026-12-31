@@ -1,9 +1,9 @@
 {
-  "versionCode": 35,
-  "versionName": "0.5.3",
+  "versionCode": 37,
+  "versionName": "0.5.5",
   "size": 86695,
-  "sha256": "700256b4056ad431ff80dba951b7774ad81dd13760de696bcda787918377c90f",
-  "notes": "0.5.3: حماية من الأوامر القديمة — أي أمر عدّى عليه أكتر من ١٠ دقايق بيتلغي ومش بيتنفذ، والرد بيقول «اتجاهل N أمر قديم». وكمان أمر cancel_pending بيلغي كل الأوامر اللي قبله في نفس الدفعة.",
+  "sha256": "e3427f9ac9399c9c47136fdc20ae5e6e1df7cfb8cd2a5947724c437e4ea3b6c7",
+  "notes": "0.5.5: (١) فلتر الأوامر بقى شغال في المسار الفوري كمان — cancel_pending مابقاش يترفض، والأوامر القديمة بتتلغي. (٢) لو خدمة التحكم مش متصلة، إشعار السمّاع بيقولها بالحرف وفيه زرار «إعادة توصيل خدمة التحكم» بيفتح شاشة إمكانية الوصول. (٣) تسجيل آخر خطأ تنفيذ أمر في التقرير (cmd_error). (٤) لوحة المفاتيح بقت بتخطيط Gboard: صف أرقام ١٢٣٤٥٦٧٨٩٠@، ٣ صفوف حروف عربي بنفس الترتيب، وصف سفلي (@?! / تبديل اللغة / ، / مسافة / . / ⏎)، وشريط أدوات فوق (⚙ GIF 🙂 تحويل لصق 🌐)، وزرار «إرسال» و«مسح الحقل» بتاع رسايلي في صف فوق اللوحة.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.3/rasaily-0.5.3.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.5/rasaily-0.5.5.apk"
 }
