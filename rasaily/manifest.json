@@ -1,9 +1,9 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1.0",
-  "size": 41435,
-  "sha256": "f4147a5149f075c963a4bb59edd0275d0ce07edbb5b80b5f6b26641904de5dae",
-  "notes": "0.1.0 — أول نسخة من «رسايلي»: بيبقى تطبيق الرسايل الافتراضي، بيقرا سجل الرسايل كامل، بيبعت من الشريحة بعد موافقتك، وبيوصل بالماستر على قناة مشفّرة بمفتاحك. فيه اختبارات داخلية وزر «ابعت التقرير» وتحديث جوّه التطبيق.",
+  "versionCode": 2,
+  "versionName": "0.2.0",
+  "size": 49697,
+  "sha256": "e2b370311756a3d245256bdb98a27c2c1b0d3d07e8daad3ae8e22b9bbd500431",
+  "notes": "0.2.0: المرحلة التانية — خدمة التحكم في التطبيقات (إمكانية الوصول). بتقرا اللي على الشاشة (نصوص وأزرار وحقول) وتضغط وتكتب وتمرّر في أي تطبيق، بتفعيل يدوي منك في إعدادات أندرويد. بتصحّي الشاشة وتعدّي القفل لو مفيش قفل أمني، وبعد الشغل بتقفلها. مفيش لقطات شاشة بتتبعت، وكل حاجة بتقف مع مفتاح القناة. تاب جديد «التحكم» فيه الحالة وزرار التفعيل وتجربة قراءة الشاشة وفتح ChatGPT.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.1.0/rasaily-0.1.0.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.2.0/rasaily-0.2.0.apk"
 }
