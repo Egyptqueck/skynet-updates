@@ -1,9 +1,9 @@
 {
-  "versionCode": 28,
-  "versionName": "0.4.6",
-  "size": 78433,
-  "sha256": "fb30b5eef56e3ab71d2300ce5a46a55e24bb1063bf725fc6c2b081901b5b7056",
-  "notes": "0.4.6: زرارين لشاشات ريلمي: «التشغيل التلقائي» و«النشاط في الخلفية» (ولو الشاشة مش موجودة بيفتح إعدادات التطبيق). المنبّه بقى يستخدم منبّه دقيق لو النظام سامح، ومسجّل وقت الفحص الجاي. التقرير بقى فيه: هل التطبيق مستثنى من توفير البطارية، هل الجهاز في Doze، هل المنبّه الدقيق مسموح، ووقت الفحص الجاي.",
+  "versionCode": 29,
+  "versionName": "0.4.7",
+  "size": 82599,
+  "sha256": "981af61f5dc99ed9686f8bbbdf1792db2bbf23880e2ce483fa3ffca45e3caf20",
+  "notes": "0.4.7: تاب جديد «الأذونات» — كل إذن بسطر: اسمه وحالته (ممنوح/مرفوض) وزرار يفتح شاشته الصح: الإشعارات، إمكانية الوصول، تثبيت تطبيقات غير معروفة، المنبهات الدقيقة، الوصول للاستخدام، الظهور فوق التطبيقات، استثناء البطارية، تعديل إعدادات النظام، كل الملفات، قراءة الإشعارات، عدم الإزعاج، مشرف الجهاز، PIP، ملء الشاشة، بيانات غير محدودة. وزرار «اطلب المهم بس» بيحدد اللي محتاجينه فعلًا. Premium SMS مستثنى بقرار واضح.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.4.6/rasaily-0.4.6.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.4.7/rasaily-0.4.7.apk"
 }
