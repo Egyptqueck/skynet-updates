@@ -1,9 +1,9 @@
 {
-  "versionCode": 31,
-  "versionName": "0.4.9",
+  "versionCode": 32,
+  "versionName": "0.5.0",
   "size": 82599,
-  "sha256": "989ee8a12b10306e5dc762e831e15c864bcfe75b1561cf932bf385f1df3bdf98",
-  "notes": "0.4.9: في تاب الأذونات بقى فيه قسم «حماية Play Protect»: بيقول لو التطبيق مقفول من النظام، وبيشرح إزاي تقفل «فحص التطبيقات» مؤقتًا من متجر Play وتفعّله تاني بعد التجربة، مع زرار يفتح المتجر.",
+  "sha256": "a6c2dbafbd517d9cf4ec41412f91af77990b9065a5500e77116146f0094a89ed",
+  "notes": "0.5.0: صلّح سطر خدمة التحكم في فحص الجهاز — بقى يفرّق بين «مفعّلة في الإعدادات» و«متصلة فعلًا»، ولو مفعّلة بس النظام فصلها بيقول: اقفلها وافتحها تاني. (قبل كده كان بيعرض مفعّلة وهي مش متصلة.)",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.4.9/rasaily-0.4.9.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.0/rasaily-0.5.0.apk"
 }
