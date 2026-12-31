@@ -1,9 +1,9 @@
 {
-  "versionCode": 34,
-  "versionName": "0.5.2",
+  "versionCode": 35,
+  "versionName": "0.5.3",
   "size": 86695,
-  "sha256": "df9240f372562881f29251f84712797b25f4d446f6108320132ce03d0e61bcc0",
-  "notes": "0.5.2: (١) لوحة رسايلي بقت لوحة مفاتيح كاملة: حروف عربي + إنجليزي + أرقام ورموز، تبديل بينهم، مسافة، مسح، وEnter — وفوقهم زرار «إرسال» و«مسح الحقل». (٢) أمر ime_type بقى يرد بعدد الحروف اللي اتكتبت والنص اللي في الحقل. (٣) مع منع سكون الشاشة اللي في 0.5.1 (WakeLock ١٠ دقايق بيتجدد مع كل أمر + أمر stay_awake).",
+  "sha256": "700256b4056ad431ff80dba951b7774ad81dd13760de696bcda787918377c90f",
+  "notes": "0.5.3: حماية من الأوامر القديمة — أي أمر عدّى عليه أكتر من ١٠ دقايق بيتلغي ومش بيتنفذ، والرد بيقول «اتجاهل N أمر قديم». وكمان أمر cancel_pending بيلغي كل الأوامر اللي قبله في نفس الدفعة.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.2/rasaily-0.5.2.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.3/rasaily-0.5.3.apk"
 }
