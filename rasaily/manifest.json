@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "0.2.3",
+  "versionCode": 6,
+  "versionName": "0.2.4",
   "size": 53793,
-  "sha256": "d00d44cf2e49071508a6e1e064de9ebda3bfbdaea4cba90dc5ac54954b80db06",
-  "notes": "0.2.3: تصليح فحص خدمة ntfy (كان بيقرا الرد غلط وبيطلع ✗ وهو سليم)، و«شخّص القناة» بقى يحترم مفتاح التشغيل/الإيقاف ومش بيبعت حاجة والقناة واقفة، والتطبيق بيعرض «بصمة المفتاح» (٨ حروف) جنب اسمي القناتين عشان أي اختلاف في المفتاح يبان فورًا.",
+  "sha256": "2085fb0f328979ec730be592b8737bad30a0d969993b167059d6934ed3f12bbd",
+  "notes": "0.2.4: نسبة مئوية وشريط تقدّم في كل عملية بتاخد وقت — تنزيل التحديث، إرسال سجل الرسايل، إرسال التقرير، وتشخيص القناة (نجح كام من كام بالنسبة). وشخّص القناة بقى يحترم مفتاح التشغيل/الإيقاف، والتطبيق بيعرض بصمة المفتاح جنب اسمي القناتين.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.2.3/rasaily-0.2.3.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.2.4/rasaily-0.2.4.apk"
 }
