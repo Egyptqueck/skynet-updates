@@ -1,9 +1,9 @@
 {
-  "versionCode": 7,
-  "versionName": "0.2.5",
+  "versionCode": 9,
+  "versionName": "0.2.7",
   "size": 57889,
-  "sha256": "53af04c322d323c8c8dde443c7275af91c2735aa72206eb5618aa8749c59c4f9",
-  "notes": "0.2.5: صندوق صادر — أي رسالة متتأجل (429 أو شبكة) بتتحفظ وبتتبعت لوحدها أول ما الشبكة تسمح، مش بتضيع. زرار «اسحب الأوامر دلوقتي» بيعرض بالتفصيل: السيرفرات اللي اتفحصت، عدد الرسايل، أي رسالة مش اتفكت، وكل أمر اتنفذ ولا لأ — مع زر نسخ. والأوامر مش بتتحسب «خلصت» غير لما ردها يتبعت فعلًا (مع إعادتين).",
+  "sha256": "85785056e992fc022a5c0fe77ba054e95bcfe007485d1af473a4392efb486453",
+  "notes": "0.2.7: تصليح فحص «هل رسايلي هو تطبيق الرسايل الافتراضي» — بقى يسأل أكتر من مصدر (getDefaultSmsPackage + الدور + إعدادات النظام) عشان ما يطلعش «مش الافتراضي» وهو افتراضي، وبيعرض اسم الافتراضي الحالي. وزرار التغيير بقى يفتح شاشة الدور، ولو مش متاحة يفتح شاشة التطبيقات الافتراضية. ومعاها تصليح القناة المهم: الرسايل كانت بتتبعت بهيدر Cache: no فالسيرفر كان بيقبلها ومش بيحفظها — اتشال، وكل رسالة بقت توصل وتتحفظ. وكمان صندوق صادر وزرار «اسحب الأوامر دلوقتي».",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.2.5/rasaily-0.2.5.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.2.7/rasaily-0.2.7.apk"
 }
