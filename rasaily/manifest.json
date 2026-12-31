@@ -1,9 +1,9 @@
 {
-  "versionCode": 40,
-  "versionName": "0.5.8",
+  "versionCode": 41,
+  "versionName": "0.5.9",
   "size": 86695,
-  "sha256": "9f8bd848346a196a56a94237842488ba4f6b5ff9ef048ec0aceeea925adc0cdd",
-  "notes": "0.5.8: (١) فقاعة عائمة «رسايلي شغال» فوق كل التطبيقات (SYSTEM_ALERT_WINDOW) — وجودها بيخلي النظام يحتفظ بالعملية حيّة فالسمّاع يستقبل الأوامر وهو في الخلفية، مش أمر واحد كل مرة تفتح التطبيق. زرار «فعّل الفقاعة العائمة» في تاب القناة. (٢) كل أمر فيه expect_pkg بيتأكد إن التطبيق المطلوب في المقدمة ويرجّعه الأول لو مش هو. (٣) التقرير فيه overlay_on و overlay_allowed و overlay_error و cmds_10m (عدد الأوامر اللي وصلت في آخر ١٠ دقايق) و cmds_total و live_state. (٤) لوحة المفاتيح: خلفية غامقة، أزرار رمادية بزوايا دائرية، مقاسات أكبر شبه Gboard.",
+  "sha256": "9cc8264f5cc90ee0aa3b4dade86d9f9d57675abbcca03bded61b161ba1741b40",
+  "notes": "0.5.9: نفس شغل 0.5.8 (فقاعة «رسايلي شغال» العائمة اللي بتخلي السمّاع شغال في الخلفية، حارس الباكدج، عدّاد الأوامر في التقرير، شكل لوحة المفاتيح شبه Gboard) + حماية: أي أمر أقدم من ٩٠ ثانية يتلغي وميتنفذش، وكل أمر بيتبعت بوقته.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.8/rasaily-0.5.8.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.9/rasaily-0.5.9.apk"
 }
