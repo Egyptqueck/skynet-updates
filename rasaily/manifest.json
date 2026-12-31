@@ -1,9 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "0.3.3",
-  "size": 70177,
-  "sha256": "ae8561cb9a5ff96ff1076ce0ecf42e181d4a71441c7a43922f75fae042e02279",
-  "notes": "0.3.3: تفريغ الشاشة بقى أوسع بكتير. الخدمة بقت تقرا كل النوافذ المفتوحة مش النافذة النشطة بس، وبتبعت معاها ملخص النوافذ (النوع والباكدج والنشاط)، وكل عنصر بقى معاه اسم الباكدج بتاعه. ده عشان نعرف لو فيه نافذة أو شيت فوق شاشة التطبيق (زي حالة ChatGPT).",
+  "versionCode": 18,
+  "versionName": "0.3.6",
+  "size": 74337,
+  "sha256": "bae399e7910d802aace0856cda86447644fd467052d149037c677d44b7714a9d",
+  "notes": "0.3.6: (١) الشاشة تفضل مولّعة طول تنفيذ تسلسل الأوامر وبعدها ترجع طبيعي (مهلة ٣ دقايق من آخر أمر، مش مفتاح دايم). (٢) قراءة لوحة المفاتيح: التطبيق بيعرف اللوحة ظاهرة ولا لأ ومين صاحبها وارتفاعها، ويقدر يفتحها ويقفلها، ويقرا نص الحقل اللي عليه التركيز. (٣) لوحة مفاتيح «رسايلي»: تكتب وتبعت Enter في أي تطبيق حتى لو شجرته مخبية (زي ChatGPT) — تفعّلها من تاب التحكم.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.3.3/rasaily-0.3.3.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.3.6/rasaily-0.3.6.apk"
 }
