@@ -1,9 +1,9 @@
 {
-  "versionCode": 26,
-  "versionName": "0.4.4",
+  "versionCode": 27,
+  "versionName": "0.4.5",
   "size": 78433,
-  "sha256": "964d5b2da9b573100d2c58f5fcd5d605d90fc8fff0a710cb0aec2537412e8120",
-  "notes": "0.4.4: فحص أوامر كل دقيقة بالمنبّه (AlarmManager) كمسار مستقل عن الخدمة الأمامية — لو ريلمي قتل الخدمة، الأوامر لسه توصل في حدود دقيقة. بيشتغل مع زرار السمّاع وبيقف معاه. والتقرير بقى فيه fast_poll وحالة السمّاع.",
+  "sha256": "a9e97563e6b38bc94a365080e6130513870512d167550f99e26a97ab8c3a5351",
+  "notes": "0.4.5: (١) إذن الإشعارات بقى مطلوب صريح، ولو مقفول الشاشة بتقول «الإشعارات مقفولة لرسايلي» مع زرار يفتح إعدادات الإشعارات. (٢) المنبّه (فحص كل دقيقة) بيتفعّل مع الزرار حتى لو الخدمة الأمامية فشلت — مسار مستقل تمامًا. (٣) أي استثناء من startForeground بيتكتب بنوعه ورسالته في التقرير. (٤) type الخدمة والأذونات (FOREGROUND_SERVICE + DATA_SYNC) متأكد منها في المانيفست.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.4.4/rasaily-0.4.4.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.4.5/rasaily-0.4.5.apk"
 }
