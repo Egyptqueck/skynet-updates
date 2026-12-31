@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "0.2.9",
+  "versionCode": 12,
+  "versionName": "0.3.0",
   "size": 66081,
-  "sha256": "2515f057705824e17904ae3f3761fa300c15704d64a74361127996a5d2ca4005",
-  "notes": "0.2.9: تاب جديد «التطبيقات» — قايمة كل التطبيقات المتثبتة بالأيقونة والاسم والباكدج، وبحث وفلتر، ولكل تطبيق تصنيف: «يتحكم فيه بالكامل» / «يفتحه بس» / «مش متاح». تقدر تفتح أي تطبيق أو تقرا شاشته وتصنّفه فعليًا (وبيكتشف نوع الواجهة: أندرويد عادي، WebView، Canvas). التصنيف بيتحفظ وبيتبعت للمستر لما يطلبه. ومعاها «فحص الجهاز» اللي بيقرا قدرات الموبايل ويختار طريقته بنفسه.",
+  "sha256": "0f1583986dee859be9485b6e2c46aa91b507f5f56b221638ca5ce10a7778b18f",
+  "notes": "0.3.0: مؤشرات التقدم بقت ظاهرة في كل التابات (شريط تحت شريط التابات) ومش محتاجة تفتح تاب معين — شريط دائري و«بيحمّل…» أول ما أي عملية تبدأ، ونسبة لما تكون معروفة. قايمة التطبيقات بقت بتحمّل في الخلفية مع مؤشر وعدّاد «N تطبيق متثبت»، وأيقوناتها متخزنة فالسكرول مابقاش بيتلخبط. ونفس الحاجة في قايمة الرسايل وفحص القناة وفحص التحديث.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.2.9/rasaily-0.2.9.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.3.0/rasaily-0.3.0.apk"
 }
