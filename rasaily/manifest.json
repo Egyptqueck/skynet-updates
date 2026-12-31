@@ -1,9 +1,9 @@
 {
-  "versionCode": 23,
-  "versionName": "0.4.1",
+  "versionCode": 24,
+  "versionName": "0.4.2",
   "size": 78433,
-  "sha256": "40295f5e19a4ff3636c367f1601a83a501d31b41bb275ac8e5698543ee2fb06c",
-  "notes": "0.4.1: إصلاح السمّاع اللي كان بيقف ومش بيرجع. الزرار بقى بيعمل إعادة تشغيل حقيقية (يقفل الخدمة ويفتحها)، وحالة الخدمة بتتقرا من النظام مش من متغير جوه التطبيق. السمّاع بيعتبر نفسه (شغال) بس لو واصله نبض من السيرفر خلال ٣ دقايق، ولو وقف الـwatchdog بيرجّعه لوحده. الإشعار الدايم فيه زرار «إعادة تشغيل». والشاشة بتقول «شغال من الساعة كذا» أو «فشل: السبب».",
+  "sha256": "aa97c56b7468ad6d4c753a24cc98adbdafb013b49bb2d6b527a92c3a9b2ccf60",
+  "notes": "0.4.2: الزرار مابقاش يكذب. حالة السمّاع بقت من النظام ومن نبض السيرفر مش من متغير محفوظ، وكل ضغطة بتعمل إيقاف ثم تشغيل، وبعد ٤ ثواني بيقول الحقيقة: «شغال ✓» أو «لسه مش شغال: السبب». والتقرير بقى فيه live_healthy و live_service من نظام التشغيل.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.4.1/rasaily-0.4.1.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.4.2/rasaily-0.4.2.apk"
 }
