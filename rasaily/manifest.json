@@ -1,9 +1,9 @@
 {
-  "versionCode": 32,
-  "versionName": "0.5.0",
+  "versionCode": 33,
+  "versionName": "0.5.1",
   "size": 82599,
-  "sha256": "a6c2dbafbd517d9cf4ec41412f91af77990b9065a5500e77116146f0094a89ed",
-  "notes": "0.5.0: صلّح سطر خدمة التحكم في فحص الجهاز — بقى يفرّق بين «مفعّلة في الإعدادات» و«متصلة فعلًا»، ولو مفعّلة بس النظام فصلها بيقول: اقفلها وافتحها تاني. (قبل كده كان بيعرض مفعّلة وهي مش متصلة.)",
+  "sha256": "e004a11530f11d4fd3d8d333e6c8bf562f77a8ade46c00015e74cd823fdc321d",
+  "notes": "0.5.1: الشاشة مابقاش تقفل في وسط التسلسل. WakeLock بيتاخد من أول لحظة يوصل فيها أي أمر (حتى والتطبيق في الخلفية) لمدة ١٠ دقايق وبيتجدد مع كل أمر، وأمر جديد stay_awake فيه مدة. شريط الحالة بقى يقول «الشاشة مولّعة لحد الساعة كذا».",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.0/rasaily-0.5.0.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.1/rasaily-0.5.1.apk"
 }
