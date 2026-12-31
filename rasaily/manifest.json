@@ -1,9 +1,9 @@
 {
-  "versionCode": 25,
-  "versionName": "0.4.3",
+  "versionCode": 26,
+  "versionName": "0.4.4",
   "size": 78433,
-  "sha256": "8dd9eddfe39d7c97d5bcdef5e61495df968cbdeeb3c92568435da60ce4854bb2",
-  "notes": "0.4.3: (١) قناة الأوامر بقت على ntfy.envs.net كأساسي (هو اللي مش بيرفض) وntfy.sh احتياطي، والأوامر بتتبعت على السيرفرين مع بعض. (٢) مسار أوامر بديل من جيت هاب: التطبيق بيسحب ملف الأوامر من المستودع كل ٣٠ ثانية طول ما السمّاع شغال، وكمان أول ما يتفتح — يعني حتى لو كل سيرفرات ntfy وقعت الأوامر توصل. (٣) التقرير بقى فيه آخر نتيجة إرسال ووقت إعادة المحاولة عشان 429 يبان.",
+  "sha256": "964d5b2da9b573100d2c58f5fcd5d605d90fc8fff0a710cb0aec2537412e8120",
+  "notes": "0.4.4: فحص أوامر كل دقيقة بالمنبّه (AlarmManager) كمسار مستقل عن الخدمة الأمامية — لو ريلمي قتل الخدمة، الأوامر لسه توصل في حدود دقيقة. بيشتغل مع زرار السمّاع وبيقف معاه. والتقرير بقى فيه fast_poll وحالة السمّاع.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.4.3/rasaily-0.4.3.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.4.4/rasaily-0.4.4.apk"
 }
