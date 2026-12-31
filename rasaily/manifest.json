@@ -1,9 +1,9 @@
 {
-  "versionCode": 19,
-  "versionName": "0.3.7",
+  "versionCode": 21,
+  "versionName": "0.3.9",
   "size": 74337,
-  "sha256": "3e9ba0fcaa58ebc16f0b3ccbbc95e7c4ba3f671fb0c54379f5e2a140c9d2cea3",
-  "notes": "0.3.7: إصلاحات للسمّاع الفوري — بقى بيسمع على السيرفرين مع بعض (ntfy.sh و ntfy.envs.net) بدل واحد بس، وتشغيل الخدمة على أندرويد 14+ بقى بيتسجل لو فشل. زرار السمّاع بقى يقولك بالظبط: شغال (وشوف الإشعار) ولا مشتغلش وليه.",
+  "sha256": "c78ff4e8c0e2ef0c5af38835d533ec87c4ceeb0e6096a4d5e9a8042238c8069b",
+  "notes": "0.3.9: (١) تشخيص السمّاع: شاشة القناة بقت تقول «بيسمع على: السيرفر/الموضوع»، وزرار «اختبر السمّاع» بيبعت أمر لنفس الموضوع ويقول وصل ولا لأ، والتقرير بقى فيه حالة السمّاع وآخر ١٠ أوامر شافها. (٢) السمّاع بيسمع على السيرفرين مع بعض. (٣) التحديث جوه التطبيق: لو إذن «تثبيت تطبيقات غير معروفة» مش متفعّل بيقولك بالظبط ويفتح الإعدادات، وأي فشل في التثبيت بيظهر برسالته بدل ما يقف ساكت.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.3.7/rasaily-0.3.7.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.3.9/rasaily-0.3.9.apk"
 }
