@@ -1,9 +1,9 @@
 {
-  "versionCode": 29,
-  "versionName": "0.4.7",
+  "versionCode": 30,
+  "versionName": "0.4.8",
   "size": 82599,
-  "sha256": "981af61f5dc99ed9686f8bbbdf1792db2bbf23880e2ce483fa3ffca45e3caf20",
-  "notes": "0.4.7: تاب جديد «الأذونات» — كل إذن بسطر: اسمه وحالته (ممنوح/مرفوض) وزرار يفتح شاشته الصح: الإشعارات، إمكانية الوصول، تثبيت تطبيقات غير معروفة، المنبهات الدقيقة، الوصول للاستخدام، الظهور فوق التطبيقات، استثناء البطارية، تعديل إعدادات النظام، كل الملفات، قراءة الإشعارات، عدم الإزعاج، مشرف الجهاز، PIP، ملء الشاشة، بيانات غير محدودة. وزرار «اطلب المهم بس» بيحدد اللي محتاجينه فعلًا. Premium SMS مستثنى بقرار واضح.",
+  "sha256": "2c78ec1fb779d09739be49a6fddbe097430c2ca0abd4e8c09736463f9b152f34",
+  "notes": "0.4.8: سجل تشخيصي للسمّاع — آخر ١٢ حدث (تشغيل/إيقاف/انقطاع/خطأ مع اسم السيرفر) بيتبعت مع التقرير. مع التقرير بقى فيه كمان حالة الأذونات (استثناء البطارية، Doze، المنبّه الدقيق، وقت الفحص الجاي) عشان نعرف بالظبط فين الحاجز على ريلمي.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.4.7/rasaily-0.4.7.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.4.8/rasaily-0.4.8.apk"
 }
