@@ -1,9 +1,9 @@
 {
-  "versionCode": 45,
-  "versionName": "0.5.13",
+  "versionCode": 46,
+  "versionName": "0.5.14",
   "size": 90791,
-  "sha256": "6a2d0e1b3fec6d9c35e9a8f7730ab0087425e191e59a8c49f99266a2c962d054",
-  "notes": "0.5.13: أمر shot بقى بيعيد المحاولة لوحده لو أندرويد رفض اللقطة بسبب سرعة التكرار (كود ٣) — لحد ٣ محاولات بفاصل ٨٠٠ مللي. + كل شغل 0.5.12: الفقاعة والسمّاع من خدمة أمامية، تسجيل استثناءات الفقاعة، حارس الباكدج، إلغاء الأوامر الأقدم من ٩٠ ثانية.",
+  "sha256": "21fb9136f36477e864e84167997d0840d8055ce2073d05df56ae5f4eb6bd8a72",
+  "notes": "0.5.14: إصلاح تكرار تنفيذ الأوامر — الأمر كان بيوصل من سيرفرين ولكل واحد message id مختلف فكان بيتنفذ مرتين (ده سبب كتابة النص مرتين). بقى بيتنفذ مرة واحدة بالاعتماد على id الأمر نفسه. + إعادة محاولة اللقطة، الفقاعة من خدمة أمامية، حارس الباكدج، إلغاء الأوامر الأقدم من ٩٠ ثانية.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.13/rasaily-0.5.13.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.14/rasaily-0.5.14.apk"
 }
