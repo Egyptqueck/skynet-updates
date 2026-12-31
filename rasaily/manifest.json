@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "0.2.4",
-  "size": 53793,
-  "sha256": "2085fb0f328979ec730be592b8737bad30a0d969993b167059d6934ed3f12bbd",
-  "notes": "0.2.4: نسبة مئوية وشريط تقدّم في كل عملية بتاخد وقت — تنزيل التحديث، إرسال سجل الرسايل، إرسال التقرير، وتشخيص القناة (نجح كام من كام بالنسبة). وشخّص القناة بقى يحترم مفتاح التشغيل/الإيقاف، والتطبيق بيعرض بصمة المفتاح جنب اسمي القناتين.",
+  "versionCode": 7,
+  "versionName": "0.2.5",
+  "size": 57889,
+  "sha256": "53af04c322d323c8c8dde443c7275af91c2735aa72206eb5618aa8749c59c4f9",
+  "notes": "0.2.5: صندوق صادر — أي رسالة متتأجل (429 أو شبكة) بتتحفظ وبتتبعت لوحدها أول ما الشبكة تسمح، مش بتضيع. زرار «اسحب الأوامر دلوقتي» بيعرض بالتفصيل: السيرفرات اللي اتفحصت، عدد الرسايل، أي رسالة مش اتفكت، وكل أمر اتنفذ ولا لأ — مع زر نسخ. والأوامر مش بتتحسب «خلصت» غير لما ردها يتبعت فعلًا (مع إعادتين).",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.2.4/rasaily-0.2.4.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.2.5/rasaily-0.2.5.apk"
 }
