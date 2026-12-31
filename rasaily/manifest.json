@@ -1,9 +1,9 @@
 {
-  "versionCode": 13,
-  "versionName": "0.3.1",
-  "size": 66081,
-  "sha256": "27dc3df0db0e476b83ff82b5ccf256c0c89b000ac3fb87c39c5fc75550861c56",
-  "notes": "0.3.1: سحب الأوامر بقى فوري. التطبيق بيفتح اتصال مفتوح على القناة وهو مفتوح في المقدمة، فأي أمر بيتنفذ في أقل من ثانية بدل ما يستنى ٥ دقايق. وأول ما تفتح التطبيق بيسحب على طول. والأوامر بقت تتبعت بأعلى أولوية (5). لو التطبيق في الخلفية لسه بيستنى الدورة العادية — عشان البطارية.",
+  "versionCode": 14,
+  "versionName": "0.3.2",
+  "size": 70177,
+  "sha256": "4dafa4e7b97fb5216cd37581e46531d49cb0e1c14f91e583bf1028c28a6bccf9",
+  "notes": "0.3.2: السمّاع الفوري بقى يقدر يشتغل والتطبيق في الخلفية. زرار جديد في تاب القناة «سمّاع فوري في الخلفية (٣٠ دقيقة)» — بيشغّل خدمة أمامية بإشعار، فأي أمر بيتنفذ في أقل من ثانية حتى وأنت جوه تطبيق تاني (زي ChatGPT). بيقفل لوحده بعد ٣٠ دقيقة، وتقدر تقفله بإيدك في أي وقت.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.3.1/rasaily-0.3.1.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.3.2/rasaily-0.3.2.apk"
 }
