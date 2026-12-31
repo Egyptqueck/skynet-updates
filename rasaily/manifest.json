@@ -1,0 +1,9 @@
+{
+  "versionCode": 1,
+  "versionName": "0.1.0",
+  "size": 41435,
+  "sha256": "f4147a5149f075c963a4bb59edd0275d0ce07edbb5b80b5f6b26641904de5dae",
+  "notes": "0.1.0 — أول نسخة من «رسايلي»: بيبقى تطبيق الرسايل الافتراضي، بيقرا سجل الرسايل كامل، بيبعت من الشريحة بعد موافقتك، وبيوصل بالماستر على قناة مشفّرة بمفتاحك. فيه اختبارات داخلية وزر «ابعت التقرير» وتحديث جوّه التطبيق.",
+  "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.1.0/rasaily-0.1.0.apk"
+}
