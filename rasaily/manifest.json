@@ -1,9 +1,9 @@
 {
-  "versionCode": 44,
-  "versionName": "0.5.12",
+  "versionCode": 45,
+  "versionName": "0.5.13",
   "size": 90791,
-  "sha256": "e9742ff9790ba2af3f38a0edfcbac655160d281e5790929cab489cd5872f95e2",
-  "notes": "0.5.12: إصلاح اختفاء الفقاعة — الفقاعة بقت بتشتغل من خدمة أمامية (LiveService) مش من الشاشة، فالفقاعة والسمّاع بيفضلوا شغالين والتطبيق في الخلفية. + تسجيل استثناء الفقاعة كامل في التقرير (overlay_error). + أمر shot (لقطة شاشة مشفّرة بترفع على القناة وبترجع لينك).",
+  "sha256": "6a2d0e1b3fec6d9c35e9a8f7730ab0087425e191e59a8c49f99266a2c962d054",
+  "notes": "0.5.13: أمر shot بقى بيعيد المحاولة لوحده لو أندرويد رفض اللقطة بسبب سرعة التكرار (كود ٣) — لحد ٣ محاولات بفاصل ٨٠٠ مللي. + كل شغل 0.5.12: الفقاعة والسمّاع من خدمة أمامية، تسجيل استثناءات الفقاعة، حارس الباكدج، إلغاء الأوامر الأقدم من ٩٠ ثانية.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.12/rasaily-0.5.12.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.13/rasaily-0.5.13.apk"
 }
