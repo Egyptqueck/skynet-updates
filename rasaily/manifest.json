@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "0.3.2",
+  "versionCode": 15,
+  "versionName": "0.3.3",
   "size": 70177,
-  "sha256": "4dafa4e7b97fb5216cd37581e46531d49cb0e1c14f91e583bf1028c28a6bccf9",
-  "notes": "0.3.2: السمّاع الفوري بقى يقدر يشتغل والتطبيق في الخلفية. زرار جديد في تاب القناة «سمّاع فوري في الخلفية (٣٠ دقيقة)» — بيشغّل خدمة أمامية بإشعار، فأي أمر بيتنفذ في أقل من ثانية حتى وأنت جوه تطبيق تاني (زي ChatGPT). بيقفل لوحده بعد ٣٠ دقيقة، وتقدر تقفله بإيدك في أي وقت.",
+  "sha256": "ae8561cb9a5ff96ff1076ce0ecf42e181d4a71441c7a43922f75fae042e02279",
+  "notes": "0.3.3: تفريغ الشاشة بقى أوسع بكتير. الخدمة بقت تقرا كل النوافذ المفتوحة مش النافذة النشطة بس، وبتبعت معاها ملخص النوافذ (النوع والباكدج والنشاط)، وكل عنصر بقى معاه اسم الباكدج بتاعه. ده عشان نعرف لو فيه نافذة أو شيت فوق شاشة التطبيق (زي حالة ChatGPT).",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.3.2/rasaily-0.3.2.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.3.3/rasaily-0.3.3.apk"
 }
