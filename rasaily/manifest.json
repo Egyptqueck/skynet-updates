@@ -1,9 +1,9 @@
 {
-  "versionCode": 27,
-  "versionName": "0.4.5",
+  "versionCode": 28,
+  "versionName": "0.4.6",
   "size": 78433,
-  "sha256": "a9e97563e6b38bc94a365080e6130513870512d167550f99e26a97ab8c3a5351",
-  "notes": "0.4.5: (١) إذن الإشعارات بقى مطلوب صريح، ولو مقفول الشاشة بتقول «الإشعارات مقفولة لرسايلي» مع زرار يفتح إعدادات الإشعارات. (٢) المنبّه (فحص كل دقيقة) بيتفعّل مع الزرار حتى لو الخدمة الأمامية فشلت — مسار مستقل تمامًا. (٣) أي استثناء من startForeground بيتكتب بنوعه ورسالته في التقرير. (٤) type الخدمة والأذونات (FOREGROUND_SERVICE + DATA_SYNC) متأكد منها في المانيفست.",
+  "sha256": "fb30b5eef56e3ab71d2300ce5a46a55e24bb1063bf725fc6c2b081901b5b7056",
+  "notes": "0.4.6: زرارين لشاشات ريلمي: «التشغيل التلقائي» و«النشاط في الخلفية» (ولو الشاشة مش موجودة بيفتح إعدادات التطبيق). المنبّه بقى يستخدم منبّه دقيق لو النظام سامح، ومسجّل وقت الفحص الجاي. التقرير بقى فيه: هل التطبيق مستثنى من توفير البطارية، هل الجهاز في Doze، هل المنبّه الدقيق مسموح، ووقت الفحص الجاي.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.4.5/rasaily-0.4.5.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.4.6/rasaily-0.4.6.apk"
 }
