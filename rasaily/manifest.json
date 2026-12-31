@@ -1,9 +1,9 @@
 {
-  "versionCode": 41,
-  "versionName": "0.5.9",
+  "versionCode": 42,
+  "versionName": "0.5.10",
   "size": 86695,
-  "sha256": "9cc8264f5cc90ee0aa3b4dade86d9f9d57675abbcca03bded61b161ba1741b40",
-  "notes": "0.5.9: نفس شغل 0.5.8 (فقاعة «رسايلي شغال» العائمة اللي بتخلي السمّاع شغال في الخلفية، حارس الباكدج، عدّاد الأوامر في التقرير، شكل لوحة المفاتيح شبه Gboard) + حماية: أي أمر أقدم من ٩٠ ثانية يتلغي وميتنفذش، وكل أمر بيتبعت بوقته.",
+  "sha256": "1babd18f0e0f747692c3d0f6e64b7b4347fdd5b51ef93d3c42ecb4ab7807fb50",
+  "notes": "0.5.10: الفقاعة العائمة «رسايلي شغال» بتطلع لوحدها أول ما تفتح التطبيق بعد ما تسمح بالظهور فوق التطبيقات — مش محتاج تضغط الزرار تاني (الزرار لسه موجود لو عايز تقفلها). ومعاها: حارس الباكدج، إلغاء أي أمر أقدم من ٩٠ ثانية، عدّاد الأوامر في التقرير (overlay_on / cmds_10m)، وشكل لوحة المفاتيح شبه Gboard.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.9/rasaily-0.5.9.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.10/rasaily-0.5.10.apk"
 }
