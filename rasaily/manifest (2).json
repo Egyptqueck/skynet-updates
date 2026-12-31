@@ -1,0 +1,9 @@
+{
+  "versionCode": 8,
+  "versionName": "0.2.6",
+  "size": 57889,
+  "sha256": "40dda78d65da71fdce2c8c85f8694c3216f7d1eb855b4719ea42ad58bf2ad86b",
+  "notes": "0.2.6: أهم تصليح لحد دلوقتي — القناة كانت بتبعت الرسايل بهيدر Cache: no، فالسيرفر كان بيقبلها (200) ومش بيحفظها، فمحدش كان بيقراها. ده كان سبب إن القناة تبان فاضية وإن الردود تضيع. اتشال الهيدر، وكل رسالة بقت تتحفظ وتتوصل فعلًا. ومعاها صندوق الصادر (الرسايل المتأجلة بتتبعت لوحدها) وزرار «اسحب الأوامر دلوقتي» بالتفاصيل.",
+  "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.2.6/rasaily-0.2.6.apk"
+}
