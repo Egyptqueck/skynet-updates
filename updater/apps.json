@@ -1,0 +1,40 @@
+{
+  "apps": [
+    {
+      "id": "flousy",
+      "name": "فلوسي",
+      "package": "org.skynet.flousy",
+      "manifest": "flousy/manifest.json"
+    },
+    {
+      "id": "rasaily",
+      "name": "رسايلي",
+      "package": "com.instinct.rasaily",
+      "manifest": "rasaily/manifest.json"
+    },
+    {
+      "id": "skynet",
+      "name": "سكاينت",
+      "package": "org.skynet.app",
+      "manifest": "manifest.json"
+    },
+    {
+      "id": "meet",
+      "name": "لمّة",
+      "package": "org.skynet.meet",
+      "manifest": "meet/manifest.json"
+    },
+    {
+      "id": "english",
+      "name": "إنجليزي",
+      "package": "org.skynet.english",
+      "manifest": "english/manifest.json"
+    },
+    {
+      "id": "updater",
+      "name": "المحدّث",
+      "package": "com.egyptqueck.updater",
+      "manifest": "updater/manifest.json"
+    }
+  ]
+}

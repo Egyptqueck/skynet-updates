@@ -1,0 +1,9 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "size": 33599,
+  "sha256": "aab5e53a388a23f80800b4077c9befb4530dd25913acfa9a2607976dc10b7bd8",
+  "notes": "1.0.0: أول نسخة. بيقرا قناة التحديث (skynet-updates) وبيقارن رقم النسخة اللي على التليفون بالجديد لكل تطبيق: فلوسي، رسايلي، سكاينت، لمّة، إنجليزي، والمحدّث نفسه. زرار «حدّث الكل» بينزّل التطبيقات واحد ورا التاني ويتحقق من البصمة والحجم واسم الحزمة قبل التثبيت، وكل تطبيق بياخد تأكيد تثبيت واحد من أندرويد. فيه فحص تلقائي في الخلفية كل ٦ ساعات بيعملك إشعار لما يبقى فيه تحديث، وفيه «فحص ذاتي» بيعرض حالة النت والأذونات والقائمة.",
+  "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/updater/updater-latest.apk",
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/updater/archive/1.0.0/updater-1.0.0.apk"
+}
