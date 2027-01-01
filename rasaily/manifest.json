@@ -1,9 +1,9 @@
 {
-  "versionCode": 48,
-  "versionName": "0.5.16",
+  "versionCode": 49,
+  "versionName": "0.5.17",
   "size": 90791,
-  "sha256": "048e60349fa121179aad7098b4d7539a5c32bb7c42a315f964b751a668340d7f",
-  "notes": "0.5.16: منع تنفيذ الأمر مرتين نهائيًا — التطبيق بيشغّل خيط لكل سيرفر، والاتنين كانوا ممكن يقرأوا نفس الأمر في نفس اللحظة (سباق) فيتنفذ مرتين. بقى فيه قفل واحد حول الفحص والتسجيل. + كل شغل 0.5.15: حارس expect_pkg الصارم، إعادة محاولة اللقطة، الفقاعة من خدمة أمامية.",
+  "sha256": "ac0250977782c9e420182c261a6c2acebe76164b4dd34407eae53c98f5203353",
+  "notes": "0.5.17: (١) لوحة المفاتيح: الصفوف بقت بتتقسم على ارتفاع اللوحة بالتساوي — مفيش تداخل في الصف الأخير (12 EN 3 / @?! كانوا فوق بعض على السامسونج). (٢) حماية الكتابة: أمر ime_type بيرفض (reason:no_editor) لو مفيش خانة كتابة مركّزة، وبيتحقق بعد الكتابة إن النص وصل فعلًا (reason:not_landed) بدل ما يقول ok وهو مش مكتوب. + كل شغل 0.5.16.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.16/rasaily-0.5.16.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.17/rasaily-0.5.17.apk"
 }
