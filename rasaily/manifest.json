@@ -1,9 +1,9 @@
 {
-  "versionCode": 49,
-  "versionName": "0.5.17",
+  "versionCode": 50,
+  "versionName": "0.5.18",
   "size": 90791,
-  "sha256": "ac0250977782c9e420182c261a6c2acebe76164b4dd34407eae53c98f5203353",
-  "notes": "0.5.17: (١) لوحة المفاتيح: الصفوف بقت بتتقسم على ارتفاع اللوحة بالتساوي — مفيش تداخل في الصف الأخير (12 EN 3 / @?! كانوا فوق بعض على السامسونج). (٢) حماية الكتابة: أمر ime_type بيرفض (reason:no_editor) لو مفيش خانة كتابة مركّزة، وبيتحقق بعد الكتابة إن النص وصل فعلًا (reason:not_landed) بدل ما يقول ok وهو مش مكتوب. + كل شغل 0.5.16.",
+  "sha256": "368e8f9a4782e1e7b0c00e6a2c1cbdce17328187a46eb884e2abedcfa14d0f2d",
+  "notes": "0.5.18: لوحة المفاتيح بقت على ترتيب Gboard العربي بالظبط — صف الأرقام ١٢٣٤٥٦٧٨٩٠@ من الشمال لليمين (مش مقلوب)، وصفوف الحروف من اليمين (ضصثقفغعهخحجد / شسيبلاتنمكط / ئءؤرلاىةوزظ)، والصف الأخير @?! 123 ، مسافة(عريضة) . ⏎. الصفوف بتتقسم على ارتفاع اللوحة فمفيش تراكب. + حماية الكتابة (no_editor / not_landed) من 0.5.17.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.17/rasaily-0.5.17.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.18/rasaily-0.5.18.apk"
 }
