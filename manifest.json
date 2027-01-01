@@ -1,9 +1,9 @@
 {
-  "versionCode": 37,
-  "versionName": "0.33.0",
-  "size": 3429814,
-  "sha256": "45be6bfdedfb51346bdda0f453517a6353f29e45bdb3236dac5e087c8c7bb18b",
-  "notes": "تاب «الزمن» جديد: 21 مصدر حقيقي عن الثقوب الدودية والمنحنيات المغلقة والسببية والمعلومات، كل واحد بمصدره وحدود دليله، وفحص رقمي لثلاث معادلات منشورة (موريس–ثورن، شرط جوت، نقطة دويتش الثابتة) يتحسب على الموبايل. مفيش أي ادعاء إن السفر في الزمن ممكن.",
-  "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-0.33.0.apk"
+ "versionCode": 38,
+ "versionName": "0.34.0",
+ "size": 3429814,
+ "sha256": "0e0733f2cc024aaf5156add8afb60c4fe75bde29856504e2436b8afdce3c9985",
+ "notes": "كل مخرجات فحص المعادلات بقت عربي: أسماء المتغيرات (كثافة الطاقة ρ، الضغط الشعاعي p_r، نصف القطر r)، وسطر حكم واضح (مثلاً «شرط الطاقة مكسور»)، والأرقام في جدول منظم كل رقم فيه LTR ومش بيتقطع، وسطر «يعني إيه؟» تحت كل نتيجة، وزرار «افتح مصدر الفحص» جوه النتيجة. مفيش أي ادعاء إن السفر في الزمن ممكن.",
+ "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-latest.apk",
+ "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-0.34.0.apk"
 }
