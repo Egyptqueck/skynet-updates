@@ -1,9 +1,9 @@
 {
-  "versionCode": 47,
-  "versionName": "0.5.15",
+  "versionCode": 48,
+  "versionName": "0.5.16",
   "size": 90791,
-  "sha256": "51c3d72b8b4b2764268da7490f38ef329f5a77588e094acd16fee81f98ee1bdf",
-  "notes": "0.5.15 (أمان): أي أمر كتابة أو ضغط لازم يكون معاه expect_pkg، والتطبيق بيرفض الأمر (ok:false, reason:wrong_package أو missing_expect_pkg) لو التطبيق اللي في المقدمة مش المطلوب — قبل التنفيذ وبعد كمان جوه الكتابة نفسها. عشان الكتابة ماتروحش لتطبيق تاني بالغلط. + إصلاح تكرار تنفيذ الأوامر (0.5.14) + الفقاعة من خدمة أمامية + إعادة محاولة اللقطة.",
+  "sha256": "048e60349fa121179aad7098b4d7539a5c32bb7c42a315f964b751a668340d7f",
+  "notes": "0.5.16: منع تنفيذ الأمر مرتين نهائيًا — التطبيق بيشغّل خيط لكل سيرفر، والاتنين كانوا ممكن يقرأوا نفس الأمر في نفس اللحظة (سباق) فيتنفذ مرتين. بقى فيه قفل واحد حول الفحص والتسجيل. + كل شغل 0.5.15: حارس expect_pkg الصارم، إعادة محاولة اللقطة، الفقاعة من خدمة أمامية.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.15/rasaily-0.5.15.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.16/rasaily-0.5.16.apk"
 }
