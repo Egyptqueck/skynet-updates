@@ -1,9 +1,9 @@
 {
-  "versionCode": 36,
-  "versionName": "0.32.0",
-  "size": 3413362,
-  "sha256": "0909741d21830875c63f149f29cd2325377bd9b5a2218eef087c53c7024b8080",
-  "notes": "نسخة موقّعة بمفتاح جديد يتحفظ عندنا. فيها نقل النسخة لتليفون تاني على نفس الشبكة من غير نت، وزرار «ابعت التقرير»، واستيراد ملف ملاحظات النسخة 0.28.0. محتاجة تثبيت مرة واحدة بعد إزالة القديمة.",
+  "versionCode": 37,
+  "versionName": "0.33.0",
+  "size": 3429814,
+  "sha256": "45be6bfdedfb51346bdda0f453517a6353f29e45bdb3236dac5e087c8c7bb18b",
+  "notes": "تاب «الزمن» جديد: 21 مصدر حقيقي عن الثقوب الدودية والمنحنيات المغلقة والسببية والمعلومات، كل واحد بمصدره وحدود دليله، وفحص رقمي لثلاث معادلات منشورة (موريس–ثورن، شرط جوت، نقطة دويتش الثابتة) يتحسب على الموبايل. مفيش أي ادعاء إن السفر في الزمن ممكن.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-0.32.0.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-0.33.0.apk"
 }
