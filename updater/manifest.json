@@ -1,9 +1,9 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "size": 33599,
-  "sha256": "aab5e53a388a23f80800b4077c9befb4530dd25913acfa9a2607976dc10b7bd8",
-  "notes": "1.0.0: أول نسخة. بيقرا قناة التحديث (skynet-updates) وبيقارن رقم النسخة اللي على التليفون بالجديد لكل تطبيق: فلوسي، رسايلي، سكاينت، لمّة، إنجليزي، والمحدّث نفسه. زرار «حدّث الكل» بينزّل التطبيقات واحد ورا التاني ويتحقق من البصمة والحجم واسم الحزمة قبل التثبيت، وكل تطبيق بياخد تأكيد تثبيت واحد من أندرويد. فيه فحص تلقائي في الخلفية كل ٦ ساعات بيعملك إشعار لما يبقى فيه تحديث، وفيه «فحص ذاتي» بيعرض حالة النت والأذونات والقائمة.",
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "size": 33669,
+  "sha256": "8e42acdd6b043e8f61f5ac5d40f4f3c657051e79d94ad8a8114da92c0bd72945",
+  "notes": "1.0.1: التحديث بقى ممكن من غير نقرة لكل تطبيق لو «المحدّث» اتعمل Device Owner (adb shell dpm set-device-owner com.egyptqueck.updater/.AdminReceiver مرة واحدة من الكمبيوتر). لو مش Device Owner، كل حاجة زي الأول بنقرة تأكيد. زودت AdminReceiver + ملف سياسات الجهاز، وسطر في «فحص ذاتي» بيقول Device Owner أيوه/لأ وDevice Admin مفعّل/مش مفعّل وهل التثبيت الصامت متاح، وزرار «إلغاء وضع Device Owner» جوّه التطبيق عشان تقدر ترجّع التليفون عادي من غير فورمات. وكمان لو بقى Device Owner بياخد إذن الإشعارات لوحده.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/updater/updater-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/updater/archive/1.0.0/updater-1.0.0.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/updater/archive/1.0.1/updater-1.0.1.apk"
 }
