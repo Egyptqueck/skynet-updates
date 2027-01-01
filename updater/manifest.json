@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
+  "versionCode": 3,
+  "versionName": "1.0.2",
   "size": 33669,
-  "sha256": "8e42acdd6b043e8f61f5ac5d40f4f3c657051e79d94ad8a8114da92c0bd72945",
-  "notes": "1.0.1: التحديث بقى ممكن من غير نقرة لكل تطبيق لو «المحدّث» اتعمل Device Owner (adb shell dpm set-device-owner com.egyptqueck.updater/.AdminReceiver مرة واحدة من الكمبيوتر). لو مش Device Owner، كل حاجة زي الأول بنقرة تأكيد. زودت AdminReceiver + ملف سياسات الجهاز، وسطر في «فحص ذاتي» بيقول Device Owner أيوه/لأ وDevice Admin مفعّل/مش مفعّل وهل التثبيت الصامت متاح، وزرار «إلغاء وضع Device Owner» جوّه التطبيق عشان تقدر ترجّع التليفون عادي من غير فورمات. وكمان لو بقى Device Owner بياخد إذن الإشعارات لوحده.",
+  "sha256": "865c9b1b2906449f2e2c5d73df0e8c9bae4cc9a56eb781a2e038715b7c66c144",
+  "notes": "1.0.2: التحديث من غير نقرة لكل تطبيق لو «المحدّث» اتعمل Device Owner. الأمر مرة واحدة من الكمبيوتر: adb shell dpm set-device-owner com.egyptqueck.updater/.AdminReceiver — وبعدها التطبيقات بتتثبّت صامتة. لو مش Device Owner، كل حاجة زي الأول بنقرة تأكيد، ولو النظام طلب تأكيد حتى وهو Device Owner بيرجع لنفس شاشة التأكيد عادي. فيه AdminReceiver + ملف سياسات الجهاز، وسطر في «فحص ذاتي»: Device Owner أيوه/لأ، Device Admin مفعّل/مش مفعّل، والتثبيت الصامت متاح/مش متاح. وزرار «إلغاء وضع Device Owner» جوّه التطبيق. وكمان لما يبقى Device Owner بيتخطى شرط «تثبيت تطبيقات غير معروفة» وبياخد إذن الإشعارات لوحده.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/updater/updater-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/updater/archive/1.0.1/updater-1.0.1.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/updater/archive/1.0.2/updater-1.0.2.apk"
 }
