@@ -1,9 +1,9 @@
 {
-  "versionCode": 52,
-  "versionName": "0.5.20",
+  "versionCode": 53,
+  "versionName": "0.5.21",
   "size": 90791,
-  "sha256": "406879481af3ce0364cb9fc9db630eb23c4845a782f06656d54263612d59f416",
-  "notes": "0.5.20: نقل سجل الرسايل بقى طلب واحد — التطبيق بيضغط السجل كله ويشفّره ويرفعه ملف واحد على القناة (sms_dump) بدل مئات الدفعات اللي كانت بتتقفل عند حد السيرفر. + دعم «قبل تاريخ» (before_ts) في أمر fetch، فالسجل ينزل على دفعات لو احتجنا. مفيش صلاحيات جديدة ومفيش تثبيت تلقائي — التثبيت بدوسة من علي زي العادة.",
+  "sha256": "5408540c145a64eb9f71ee033b2d6d19eb33ff9081df991ade0321117ce58d84",
+  "notes": "0.5.21: القناة بقت أذكى مع رفض السيرفر: لو ntfy.sh رفض (429) التطبيق يفضل على ntfy.envs.net على طول ويستبعد السيرفر اللي رفض دقيقتين، والتأجيل بقى أقصر (15/30/60/120 ث بدل 30 ث/5/15 د). وأوامر قناة جيت هاب بقت تتنفذ فعلًا (كانت بتتلغي لأنها أقدم من 90 ثانية — دلوقتي مسموح لها ساعة)، والردود المتأخرة بتتبعت على طول بعد التنفيذ. وفحص الخلفية بقى كل 15 دقيقة بدل 30. مفيش صلاحيات جديدة ومفيش تثبيت تلقائي.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.20/rasaily-0.5.20.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.21/rasaily-0.5.21.apk"
 }
