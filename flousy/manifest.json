@@ -4,6 +4,6 @@
   "size": 234774,
   "sha256": "5ec40bc5ff086aaa39a11dee8bcdc4597f4b60ff350630684a63784898400727",
   "notes": "0.1.51: كل تسجيل بقى ليه وقته بالتاريخ والساعة والثانية، بيتسجل لوحده وقت الإنشاء، والقوايم بتعرض التاريخ والساعة، وكشف الحساب بيعرض الثواني. البنود القديمة زي ما هي من غير أي وقت مخترع. وكمان تقدر تحط صورة اختيارية مع المصروف أو الدخل أو الجملة الصوتية: بتتصغر على الجهاز (١٢٠٠ بكسل، جودة ٧٥٪) وبتظهر مصغّرة وتتفتح باللمس، وبتتشال مع البند، ومابتتبعتش في المزامنة ولا في التقرير.",
-  "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/flousy-latest.apk",
+  "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.51/flousy-0.1.51.apk",
   "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/flousy/archive/0.1.51/flousy-0.1.51.apk"
 }
