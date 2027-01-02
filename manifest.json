@@ -1,9 +1,9 @@
 {
- "versionCode": 45,
- "versionName": "0.41.0",
- "size": 3442163,
- "sha256": "4a8b9468a92d291959b53fcf09aba114e0219782392f3a0c1ec43e300177397e",
- "notes": "إصلاح سبب إن التطبيق مش بيفتح في 0.40.0: تعديل نص جوه ملف dex كان كسر بصمة الملف (checksum + signature) وأندرويد بيرفض يشغّله. البصمة اتعملت من جديد واتأكدت على الملف النهائي، والتطبيق بقى بيفتح عادي. باقي المحتوى زي 0.40.0 بالظبط: التقرير بيتحفظ في طابور وبيعيد لوحده على قناة skynet-diag-3mlunfd2ihn985csare0، ورسايل أخطاء جوجل بالعربي.",
+ "versionCode": 46,
+ "versionName": "0.36.1",
+ "size": 3438067,
+ "sha256": "0efb6d47e9968c8352b1e30c4d2d63cf1c969e58701e0be040f171588edfe8fe",
+ "notes": "رجوع لكود 0.36.0 اللي كان بيفتح عندك بالحرف، من غير أي إضافة أو تغيير، برقم نسخة أعلى بس (46 / 0.36.1) عشان التحديث يمشي. اللي فيها: تاب «الحماية» (بصمة SHA-256 على بيانات التطبيق + سجل أحداث مربوط بالهاش)، وكل حاجة تانية زي ما كانت في 0.36.0.",
  "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-latest.apk",
- "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-0.41.0.apk"
+ "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-0.36.1.apk"
 }
