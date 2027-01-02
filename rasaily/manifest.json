@@ -1,9 +1,9 @@
 {
-  "versionCode": 53,
-  "versionName": "0.5.21",
-  "size": 90791,
-  "sha256": "5408540c145a64eb9f71ee033b2d6d19eb33ff9081df991ade0321117ce58d84",
-  "notes": "0.5.21: القناة بقت أذكى مع رفض السيرفر: لو ntfy.sh رفض (429) التطبيق يفضل على ntfy.envs.net على طول ويستبعد السيرفر اللي رفض دقيقتين، والتأجيل بقى أقصر (15/30/60/120 ث بدل 30 ث/5/15 د). وأوامر قناة جيت هاب بقت تتنفذ فعلًا (كانت بتتلغي لأنها أقدم من 90 ثانية — دلوقتي مسموح لها ساعة)، والردود المتأخرة بتتبعت على طول بعد التنفيذ. وفحص الخلفية بقى كل 15 دقيقة بدل 30. مفيش صلاحيات جديدة ومفيش تثبيت تلقائي.",
+  "versionCode": 54,
+  "versionName": "0.5.22",
+  "size": 94887,
+  "sha256": "b3ae51c14c085cebc8ef1d9620dd1e96bb17d826cc9ed8ad80e43e8f0aa936c5",
+  "notes": "0.5.22: رسايلي بيقوم لوحده بعد إعادة تشغيل التليفون — استقبال BOOT_COMPLETED بيشغّل خدمة السمّاع في الخلفية ويجدول الفحص، من غير ما حد يفتح التطبيق، وبيبعت بلاغ «بوت» للمستر فيه النسخة والبطارية ووقت الإقلاع. الخدمة START_STICKY وبترجّع نفسها لو أندرويد قفلها أو المستخدم شال التطبيق من التطبيقات الأخيرة، والفحص السريع بيفضل كل دقيقة (وكل ٥ دقايق لو البطارية تحت ٢٠٪ ومش بتتشحن) عشان التليفون يستحمل على الشاحن. مفيش صلاحيات جديدة ومفيش تثبيت تلقائي.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.21/rasaily-0.5.21.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.22/rasaily-0.5.22.apk"
 }
