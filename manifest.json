@@ -1,9 +1,9 @@
 {
- "versionCode": 41,
- "versionName": "0.37.0",
- "size": 3442226,
- "sha256": "5773a59272d548eb273e8031a9f88a247009837f89b127e819323f59319887b2",
- "notes": "الشات بقى بيتكلم بالنموذج اللي على الجهاز من غير نت: التطبيق بيبني «ورقة حقائق» من اللي اتحسب فعلاً (نتايج المعادلات بأرقامها ومصادرها، حالة الحماية، عدد المصادر)، والنموذج بيقراها ويجاوب منها — الحساب بيفضل في التطبيق. وكل رقم في الجواب بيتفحص: أي رقم مش موجود في الورقة بيتحط تحته تحذير. الشات لسه شاشة لوحدها، وتاب الزمن والتحليل ما اتغيروش. تاب «الحماية» زي ما هو.",
+ "versionCode": 42,
+ "versionName": "0.38.0",
+ "size": 3438067,
+ "sha256": "9e40ffafb37d38fb2cf85f079260aab28efb1555cd55d93704c7fb0b74e7a8e1",
+ "notes": "تاب المحادثة رجع زي 0.36.0 بالظبط: نفس الشكل ونفس السلوك، من غير النموذج المحلي. تاب «الحماية» وتاب الزمن والتحليل زي ما هم ما اتغيروش. الشات بيرجع يستخدم مفتاح Gemini لو متظبط، ولو مش متظبط بيقول كده صريح.",
  "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-latest.apk",
- "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-0.37.0.apk"
+ "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-0.38.0.apk"
 }
