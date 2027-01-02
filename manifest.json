@@ -1,9 +1,9 @@
 {
- "versionCode": 42,
- "versionName": "0.38.0",
- "size": 3438067,
- "sha256": "9e40ffafb37d38fb2cf85f079260aab28efb1555cd55d93704c7fb0b74e7a8e1",
- "notes": "تاب المحادثة رجع زي 0.36.0 بالظبط: نفس الشكل ونفس السلوك، من غير النموذج المحلي. تاب «الحماية» وتاب الزمن والتحليل زي ما هم ما اتغيروش. الشات بيرجع يستخدم مفتاح Gemini لو متظبط، ولو مش متظبط بيقول كده صريح.",
+ "versionCode": 44,
+ "versionName": "0.40.0",
+ "size": 3442163,
+ "sha256": "ba991f33788f361cf4c7b41d281516eda3ceb6cbad630003cc5798607a00db10",
+ "notes": "زرار التقرير: التقرير بيتحفظ في طابور على الجهاز، ولو السيرفر رفض (429) بيعيد لوحده ٤ محاولات بفواصل زمنية وبيحترم retry_after، والرسالة بقت «السيرفر مشغول، هحاول تاني» بدل رقم. ولو فشل كله، التقرير بيفضل محفوظ وبيتبعت لوحده أول ما يرجع. التقرير بقى على قناة سكاينت الخاصة skynet-diag-3mlunfd2ihn985csare0 بدل القناة المشتركة. الشات: رسايل أخطاء جوجل بقت عربي واضح لكل حالة (مفتاح مرفوض / مش مفعّل / حصة / موديل) بدل رقم خام.",
  "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-latest.apk",
- "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-0.38.0.apk"
+ "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-0.40.0.apk"
 }
