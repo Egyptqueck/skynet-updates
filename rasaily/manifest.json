@@ -1,9 +1,9 @@
 {
-  "versionCode": 54,
-  "versionName": "0.5.22",
-  "size": 94887,
-  "sha256": "b3ae51c14c085cebc8ef1d9620dd1e96bb17d826cc9ed8ad80e43e8f0aa936c5",
-  "notes": "0.5.22: رسايلي بيقوم لوحده بعد إعادة تشغيل التليفون — استقبال BOOT_COMPLETED بيشغّل خدمة السمّاع في الخلفية ويجدول الفحص، من غير ما حد يفتح التطبيق، وبيبعت بلاغ «بوت» للمستر فيه النسخة والبطارية ووقت الإقلاع. الخدمة START_STICKY وبترجّع نفسها لو أندرويد قفلها أو المستخدم شال التطبيق من التطبيقات الأخيرة، والفحص السريع بيفضل كل دقيقة (وكل ٥ دقايق لو البطارية تحت ٢٠٪ ومش بتتشحن) عشان التليفون يستحمل على الشاحن. مفيش صلاحيات جديدة ومفيش تثبيت تلقائي.",
+  "versionCode": 55,
+  "versionName": "0.5.23",
+  "size": 98983,
+  "sha256": "bc9ac99892b071cd58c9662e59882982a058d0aec0a6e784e14a8a97304344a5",
+  "notes": "0.5.23: جسر مع ترمكس — أمر sh من القناة بينفّذ في ترمكس عبر RUN_COMMAND ويرجّع المخرج والكود. قايمة أوامر عادية مسموحة (ls, cat, df, free, ip, ping, termux-battery-status, termux-notification …)، وقايمة تانية محتاجة تأكيد صريح (python, pip, git, curl, node): مش بتشتغل غير لما الأمر ييجي وانت حاطط confirm=true. أي أمر برّا القايمتين بيترفض وبيتبلّغ. ممنوع أي حاجة فيها rm أو حذف أو -delete/-exec أو رموز شل. كل أمر بيتسجل محليًا (الوقت والأمر والكود والمخرج) وأمر sh_log بيرجّعه. لو allow-external-apps مش متظبط في ترمكس بيوصل سبب واضح بالعربي. وفيها كل اللي في 0.5.22 (تشغيل تلقائي بعد إعادة التشغيل + بلاغ بوت). مفيش تثبيت تلقائي.",
   "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/rasaily-latest.apk",
-  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.22/rasaily-0.5.22.apk"
+  "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/rasaily/archive/0.5.23/rasaily-0.5.23.apk"
 }
