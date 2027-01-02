@@ -1,9 +1,9 @@
 {
- "versionCode": 44,
- "versionName": "0.40.0",
+ "versionCode": 45,
+ "versionName": "0.41.0",
  "size": 3442163,
- "sha256": "ba991f33788f361cf4c7b41d281516eda3ceb6cbad630003cc5798607a00db10",
- "notes": "زرار التقرير: التقرير بيتحفظ في طابور على الجهاز، ولو السيرفر رفض (429) بيعيد لوحده ٤ محاولات بفواصل زمنية وبيحترم retry_after، والرسالة بقت «السيرفر مشغول، هحاول تاني» بدل رقم. ولو فشل كله، التقرير بيفضل محفوظ وبيتبعت لوحده أول ما يرجع. التقرير بقى على قناة سكاينت الخاصة skynet-diag-3mlunfd2ihn985csare0 بدل القناة المشتركة. الشات: رسايل أخطاء جوجل بقت عربي واضح لكل حالة (مفتاح مرفوض / مش مفعّل / حصة / موديل) بدل رقم خام.",
+ "sha256": "4a8b9468a92d291959b53fcf09aba114e0219782392f3a0c1ec43e300177397e",
+ "notes": "إصلاح سبب إن التطبيق مش بيفتح في 0.40.0: تعديل نص جوه ملف dex كان كسر بصمة الملف (checksum + signature) وأندرويد بيرفض يشغّله. البصمة اتعملت من جديد واتأكدت على الملف النهائي، والتطبيق بقى بيفتح عادي. باقي المحتوى زي 0.40.0 بالظبط: التقرير بيتحفظ في طابور وبيعيد لوحده على قناة skynet-diag-3mlunfd2ihn985csare0، ورسايل أخطاء جوجل بالعربي.",
  "url": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-latest.apk",
- "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-0.40.0.apk"
+ "archive": "https://raw.githubusercontent.com/Egyptqueck/skynet-updates/main/skynet-0.41.0.apk"
 }
